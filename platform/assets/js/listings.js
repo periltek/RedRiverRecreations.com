@@ -225,7 +225,7 @@
         empty.hidden = false;
         empty.textContent = all.length
           ? 'No business matches that search. Try fewer words, a different match mode, or clear the filters.'
-          : 'No businesses are mirrored here yet. Run The Red > Red Platform Editor > Sync publications.';
+          : 'The directory is still filling in. Check back soon, or search again later.';
       }
     }
   }

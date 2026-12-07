@@ -320,7 +320,7 @@
         empty.className = 'empty';
         empty.textContent = publications.length
           ? 'Nothing in this section yet.'
-          : 'No publications here yet. Run The Red > Red Platform Editor > Sync publications.';
+          : 'The first issues are on their way. Check back soon.';
         grid.appendChild(empty);
         return;
       }
@@ -448,16 +448,7 @@
     if (stat) {
       stat.textContent = publications.length
         ? publications.length + (publications.length === 1 ? ' issue' : ' issues')
-        : 'None synced';
-    }
-
-    var manifest = $('#stat-manifest');
-    if (manifest && publicationIndex.manifestVersion) {
-      manifest.textContent = publicationIndex.manifestVersion;
-    }
-    var footerManifest = $('#footer-manifest');
-    if (footerManifest && publicationIndex.manifestVersion) {
-      footerManifest.textContent = 'Manifest ' + publicationIndex.manifestVersion;
+        : 'Coming soon';
     }
 
     var latest = newestFirst(publications)[0];

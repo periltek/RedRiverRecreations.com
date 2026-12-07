@@ -186,7 +186,7 @@
 
   var media = listing.media || [];
   if (media.length) {
-    var mediaSection = section('Videos & interactive');
+    var mediaSection = section('Watch & explore');
     var list = element('ul', 'detail__media');
     media.forEach(function (entry) {
       var item = document.createElement('li');
@@ -208,9 +208,9 @@
   }
 
   if (listing.packageId) {
-    var packageSection = section('Full content package');
+    var packageSection = section('More from this business');
     packageSection.appendChild(element('p', '',
-      'This business also publishes a full interactive package. Read the web edition here, or open it in The Red app for the offline version.'));
+      'There is a longer read from this business too. Open it here, or keep it on your phone in The Red app for when the signal drops.'));
     var packageLink = element('a', 'btn btn--line', listing.packageLabel || 'Open the package');
     packageLink.href = 'publication.html?id=' + encodeURIComponent(listing.packageId);
     packageSection.appendChild(packageLink);
@@ -236,7 +236,7 @@
     table.appendChild(body);
     hoursPanel.appendChild(table);
   } else {
-    hoursPanel.appendChild(element('p', 'lookup__hint', 'Hours are not listed yet.'));
+    hoursPanel.appendChild(element('p', 'lookup__hint', 'Hours aren\u2019t listed yet - a quick call is the surest answer.'));
   }
   aside.appendChild(hoursPanel);
 

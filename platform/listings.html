@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#161110">
 <title>Business directory - The Red</title>
-<meta name="description" content="Look up local businesses in the Red River Gorge: hours, contact details, directions, promotions, events and offers.">
+<meta name="description" content="Look up places to eat, stay and stock up around the Red River Gorge: hours, contact details, directions, offers and events.">
 <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/directory.css">
@@ -41,7 +41,7 @@
     <div class="wrap">
       <p class="eyebrow"><span class="pip" aria-hidden="true"></span><span data-listings="eyebrow">Public directory</span></p>
       <h1>Look up a business<br><em>before the tunnel.</em></h1>
-      <p class="lede" data-listings="intro">Hours, phone numbers, directions and what is on this week, published by the businesses themselves.</p>
+      <p class="lede" data-listings="intro">Hours, phone numbers, directions and what is on this week - kept by the businesses around the gorge.</p>
 
       <form class="lookup__form" id="lookup-form" role="search" action="listings.html" method="get">
         <label class="lookup__search" for="lookup-q">
@@ -49,7 +49,7 @@
           <input id="lookup-q" name="q" type="search" placeholder="Pizza, firewood, rentals, open late&hellip;" aria-label="Search the business directory" autocomplete="off">
         </label>
         <select class="lookup__mode" id="lookup-mode" name="mode" aria-label="How to match your search">
-          <option value="all">Match any field</option>
+          <option value="all">Everything</option>
           <option value="name">Business name</option>
           <option value="category">Category &amp; tags</option>
           <option value="description">Description</option>
@@ -57,7 +57,7 @@
         <button class="btn btn--solid" type="submit">Search</button>
       </form>
 
-      <p class="lookup__hint" data-listings="note">Every listing below is a Public Listing page: the same HTML the app reads, so the details match wherever you look them up.</p>
+      <p class="lookup__hint" data-listings="note">Details come from each business. Hours and offers can change, so a quick call before you drive out is always worth it - the directory is still filling in.</p>
     </div>
   </section>
 
@@ -69,7 +69,7 @@
           <span class="lookup__features-label">Show only</span>
           <label class="feature-toggle"><input type="checkbox" id="feature-offers" data-feature="offers"> Offers</label>
           <label class="feature-toggle"><input type="checkbox" id="feature-events" data-feature="events"> Events</label>
-          <label class="feature-toggle"><input type="checkbox" id="feature-media" data-feature="media"> Video &amp; interactive</label>
+          <label class="feature-toggle"><input type="checkbox" id="feature-media" data-feature="media"> Videos</label>
         </div>
       </div>
 
@@ -92,7 +92,7 @@
         <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 27V17c0-6 4.9-11 11-11s11 5 11 11v10h-5V17c0-3.3-2.7-6-6-6s-6 2.7-6 6v10z"/></svg></span>
         <span class="brand__text">THE RED</span>
       </a>
-      <p data-site="description">The Red is an independent region desk and mobile field guide.</p>
+      <p data-site="description">The Red is an independent field guide to the Red River Gorge &amp; Natural Bridge, built in the open.</p>
     </div>
     <nav class="footer__nav" aria-label="Footer">
       <a href="RedHome.html#publications">Publications</a>
