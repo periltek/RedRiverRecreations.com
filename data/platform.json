@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "updatedUtc": "2026-12-07T07:35:23.0395759Z",
+    "updatedUtc": "2026-12-07T08:25:15.4909505Z",
     "site": {
         "title": "The Red",
         "eyebrow": "Red River Gorge & Natural Bridge, Kentucky",
@@ -9,7 +9,7 @@
         "notice": "The Red is being built in the open. Some pages are still taking shape, details can change, and the app is not released yet - thanks for reading while it comes together.",
         "heroImage": "assets/img/hero.png",
         "heroImageAlt": "Layered ridgelines and a sandstone arch at dusk in the Red River Gorge",
-        "brandMark": ""
+        "brandMark": "assets/img/brand-2.svg"
     },
     "region": {
         "name": "Red River Gorge & Natural Bridge",
