@@ -1,12 +1,12 @@
 {
     "schemaVersion": 1,
-    "updatedUtc": "2026-12-07T08:40:53.3810832Z",
+    "updatedUtc": "2026-12-07T17:02:56.7983048Z",
     "site": {
-        "title": "The Red",
-        "eyebrow": "Red River Gorge & Natural Bridge, Kentucky",
-        "tagline": "A field guide to the Red River Gorge & Natural Bridge - the trails, the local places, and the issues we publish, made to be read before the signal drops.",
+        "title": "The Red - Regional Platform",
+        "eyebrow": "serving the Red River Gorge & Natural Bridge",
+        "tagline": "A platform designed and dedicated for informational coverage of the Red River Gorge & Natural Bridge regions of Eastern Kentucky.",
         "description": "The Red is an independent field guide to the Red River Gorge & Natural Bridge. We write about the region, keep a directory of the places around it, and build the app that carries both off-grid.",
-        "notice": "The Red is being built in the open. Some pages are still taking shape, details can change, and the app is not released yet - thanks for reading while it comes together.\n \nThe Red Dev",
+        "notice": "As the Red Platform is developed, somes pages, details, and general information, features, &/or services may change. Both the online site and mobile app has been made accessible to begin public testing. If you experience any issues, please contact us as AppSupport@RedRiverRecreations to report an issue. A live bug tracker will be made avaiable in time.\n\nThe Red Dev",
         "heroImage": "assets/img/hero.png",
         "heroImageAlt": "Layered ridgelines and a sandstone arch at dusk in the Red River Gorge",
         "brandMark": "assets/img/brand-2.svg"
@@ -56,12 +56,12 @@
     },
     "app": {
         "name": "The Red",
-        "status": "In development",
+        "status": "In development - beta available",
         "summary": "A field guide that keeps working after the signal drops. Region notes, local places, events, offers and every issue we publish - saved to your phone, ready at the trailhead.",
-        "note": "The app is in development for Android and iOS. Progress notes go up on Facebook as each piece lands.",
+        "note": "The app is in live development and for Android and iOS. Progress notes go up on Facebook as each piece lands.",
         "platforms": [
-            "Android",
-            "iOS"
+            "Android - 2026/2027",
+            "iOS - 2027/2028"
         ],
         "features": [
             {
@@ -88,7 +88,7 @@
             "label": "Ko-fi",
             "handle": "@thereddeveloper",
             "url": "https://ko-fi.com/thereddeveloper",
-            "note": "Support the work and keep the region coverage independent."
+            "note": "Support the work and keep the region coverage independent. Every tip & donation helps the app stay independent and grow. Promos, various product, & more are planned."
         },
         {
             "key": "facebook",
@@ -109,34 +109,26 @@
         {
             "kind": "Mobile app",
             "title": "The Red",
-            "summary": "A field guide for the gorge that keeps working after the signal drops.",
+            "summary": "A digital guide for the RRG/Natural Bridge area. The system cache's various types of data for offline use that available even after the signal drops. This requires at least one update before you hit the woods to store the initial data.",
             "status": "In development",
             "label": "Follow along",
             "url": "#connect"
         },
         {
-            "kind": "Local directory",
-            "title": "The business directory",
+            "kind": "Local Directory",
+            "title": "The Red Directory",
             "summary": "Hours, directions and this week's offers, kept by the places around the gorge.",
-            "status": "Growing",
+            "status": "System structuring complete - Data Entry Needed",
             "label": "Browse listings",
             "url": "listings.html"
         },
         {
             "kind": "Channel",
             "title": "RRG TV",
-            "summary": "Field footage and short films from the gorge, published under Red River Recs.",
-            "status": "Ongoing",
+            "summary": "Our official YouTube channel is where a large variety of content is planned for release as we build the platform. From local lore, spooky camping stories, virtual 360 degree tours, & more.",
+            "status": "In Planning & Development",
             "label": "Watch on YouTube",
             "url": "https://www.youtube.com/@RedRiverRecs"
-        },
-        {
-            "kind": "Reading",
-            "title": "How this is made",
-            "summary": "A plain-language guide to the publishing behind The Red, for anyone curious about the craft.",
-            "status": "Available",
-            "label": "Read the guide",
-            "url": "downloads/the-red-content-system-user-guide.pdf"
         }
     ],
     "updates": [
@@ -146,32 +138,27 @@
             "body": "The region, the app and everything we publish now share one address. Take a look around - more is landing each week."
         },
         {
-            "date": "2026-12-05",
-            "title": "December issue is live",
-            "body": "The December newsletter, a first-trail guide, the events calendar and the winter offers sheet are all readable now."
-        },
-        {
             "date": "2026-12-04",
             "title": "A work in progress, by design",
-            "body": "The Red is being built in the open. Things will move, some details will be wrong, and we will keep fixing them as readers tell us what they find."
+            "body": "The Red is being built in the open. Things may move, some details may be wrong, and the app may be down for maintenance from time to time as we implement various types of updates."
         }
     ],
     "offer": {
-        "eyebrow": "This month's offers",
-        "title": "Trailhead Offers",
-        "summary": "Midweek cabins, hot slices, and gear you can rent instead of buying. Valid through January 31.",
-        "buttonLabel": "Read the offers",
+        "eyebrow": "Coming Soon",
+        "title": "Discounts, Deals, & Promos",
+        "summary": "Local promotion packages are currently being planned. ",
+        "buttonLabel": "Check Listings",
         "publicationId": "promo.trailhead-offers"
     },
     "publications": {
-        "intro": "Short issues from the gorge - what is happening, where to go, and what is worth knowing before you drive out.",
-        "webNote": "Open any issue right here in the browser. No account, no download.",
-        "appOnlyNote": "The app keeps every issue on your phone, so it still reads when the bars disappear."
+        "intro": "Stay up to date. Know what's happening around the RRG.",
+        "webNote": "Articles are available here in the browser. No account, no download required.",
+        "appOnlyNote": "For an ehanced viewing experience or to find information with more depth, the Red Mobile is available as a free app, funded only by local promos, tips, & donations. NO 3rd party advertising is permitted through the app."
     },
     "listings": {
-        "eyebrow": "Local directory",
-        "intro": "Hours, phone numbers, directions and what is on this week - kept by the businesses around the gorge.",
-        "note": "Details come from each business. Hours and offers can change, so a quick call before you drive out is always worth it - the directory is still filling in.",
+        "eyebrow": "View it here, or download the app",
+        "intro": "We offer several features to make your trip easier to plan, and to increase local awareness.",
+        "note": "Details come from each business. Hours and offers can change, so a quick call before you drive out is always worth it - the directory is still under construction and will feature regular updates as needed.",
         "searchPlaceholder": "Pizza, firewood, rentals, open late..."
     }
 }
