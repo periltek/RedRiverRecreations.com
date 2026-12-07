@@ -185,7 +185,7 @@ p { margin: 0 0 1rem; }
   background: var(--accent);
   box-shadow: 0 8px 18px rgba(216, 69, 47, 0.3);
 }
-.brand__mark svg { width: 20px; height: 20px; fill: #1a0f0c; }
+.brand__mark img { width: 34px; height: 34px; display: block; border-radius: 12px; }
 .brand__text { font-family: var(--sans); font-size: 0.82rem; font-weight: 800; letter-spacing: 0.18em; color: var(--ink); }
 .brand__sub { font-size: 0.64rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted-2); }
 
