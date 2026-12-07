@@ -1,5 +1,5 @@
 {
-    "generatedUtc": "2026-12-07T17:11:06.7697936Z",
+    "generatedUtc": "2026-12-07T18:03:24.8909153Z",
     "files": [
         "listing.html",
         "listings.html",
@@ -9,6 +9,7 @@
         "RedHome.html",
         "data/listings.js",
         "data/listings.json",
+        "data/npc-facts.json",
         "data/platform.js",
         "data/platform.json",
         "data/publications.js",
@@ -35,8 +36,6 @@
         "publications/events.december-calendar/index.html",
         "publications/guide.hiking-basics/content.json",
         "publications/guide.hiking-basics/index.html",
-        "publications/newsletter.december-2026/content.json",
-        "publications/newsletter.december-2026/index.html",
         "publications/newsletter.december.at.the.gorge/content.json",
         "publications/newsletter.december.at.the.gorge/index.html",
         "publications/newsletter.the.red/content.json",
@@ -51,9 +50,6 @@
         "publications/guide.hiking-basics/images/hero.svg",
         "publications/guide.hiking-basics/scripts/red-bridge.js",
         "publications/guide.hiking-basics/styles/publication.css",
-        "publications/newsletter.december-2026/images/hero.svg",
-        "publications/newsletter.december-2026/scripts/red-bridge.js",
-        "publications/newsletter.december-2026/styles/publication.css",
         "publications/newsletter.december.at.the.gorge/images/hero.png",
         "publications/newsletter.december.at.the.gorge/images/hero.svg",
         "publications/newsletter.december.at.the.gorge/scripts/red-bridge.js",
