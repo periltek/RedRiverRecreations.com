@@ -1,12 +1,12 @@
 {
     "schemaVersion": 1,
-    "updatedUtc": "2026-12-07T08:25:15.4909505Z",
+    "updatedUtc": "2026-12-07T08:40:53.3810832Z",
     "site": {
         "title": "The Red",
         "eyebrow": "Red River Gorge & Natural Bridge, Kentucky",
         "tagline": "A field guide to the Red River Gorge & Natural Bridge - the trails, the local places, and the issues we publish, made to be read before the signal drops.",
         "description": "The Red is an independent field guide to the Red River Gorge & Natural Bridge. We write about the region, keep a directory of the places around it, and build the app that carries both off-grid.",
-        "notice": "The Red is being built in the open. Some pages are still taking shape, details can change, and the app is not released yet - thanks for reading while it comes together.",
+        "notice": "The Red is being built in the open. Some pages are still taking shape, details can change, and the app is not released yet - thanks for reading while it comes together.\n \nThe Red Dev",
         "heroImage": "assets/img/hero.png",
         "heroImageAlt": "Layered ridgelines and a sandstone arch at dusk in the Red River Gorge",
         "brandMark": "assets/img/brand-2.svg"
