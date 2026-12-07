@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="gorgeTitle gorgeDesc">
+  <title id="gorgeTitle">Red River Gorge at dusk</title>
+  <desc id="gorgeDesc">Layered ridgelines, a low sun, and a sandstone arch above the valley.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18100e"/>
+      <stop offset="0.34" stop-color="#43241c"/>
+      <stop offset="0.58" stop-color="#8e4229"/>
+      <stop offset="0.78" stop-color="#c97343"/>
+      <stop offset="1" stop-color="#e7a86e"/>
+    </linearGradient>
+    <radialGradient id="sunglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f7c493" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#e39561" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#e39561" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5a776" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#e5a776" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#e5a776" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d1411"/>
+      <stop offset="1" stop-color="#100c0a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="836" cy="466" r="230" fill="url(#sunglow)"/>
+  <circle cx="836" cy="466" r="72" fill="#f4bd8b" opacity="0.88"/>
+
+  <g fill="#2e1a15" opacity="0.55">
+    <path d="M0 505 L86 462 L152 484 L236 438 L318 480 L402 452 L486 492 L560 470 L652 500 L742 468 L828 500 L918 474 L1010 502 L1096 478 L1200 506 V900 H0 Z"/>
+  </g>
+  <rect y="470" width="1200" height="120" fill="url(#haze)"/>
+
+  <g fill="#3c231b" opacity="0.8">
+    <path d="M0 566 L74 528 L168 556 L252 512 L344 552 L430 520 L520 560 L610 534 L702 566 L792 536 L884 568 L972 540 L1064 570 L1152 546 L1200 562 V900 H0 Z"/>
+  </g>
+
+  <g fill="#2a1914" opacity="0.92">
+    <path d="M0 640 L96 604 L190 630 L282 594 L372 632 L466 602 L556 638 L650 610 L744 642 L836 614 L928 646 L1020 618 L1112 650 L1200 628 V900 H0 Z"/>
+  </g>
+
+  <g stroke="#120d0b" stroke-width="3" fill="none" opacity="0.55" stroke-linecap="round">
+    <path d="M296 214 q12 -10 24 0 q12 -10 24 0"/>
+    <path d="M366 244 q10 -8 20 0 q10 -8 20 0"/>
+    <path d="M258 268 q9 -7 18 0 q9 -7 18 0"/>
+  </g>
+
+  <g fill="#4a2c21" opacity="0.85">
+    <path d="M0 706 C82 682 150 690 222 714 C300 740 360 728 434 700 C508 672 566 686 636 716 C712 748 780 738 856 712 C934 686 1000 700 1078 722 C1132 738 1172 744 1200 740 V900 H0 Z"/>
+  </g>
+
+  <g fill="url(#front)" fill-rule="evenodd">
+    <path d="M0 900 V772 C64 744 128 716 196 680 C268 642 332 612 396 616 C456 620 504 656 536 700 C576 754 646 786 726 806 C816 828 906 816 1000 838 C1088 858 1150 878 1200 892 V900 Z
+             M318 900 V774 C318 714 340 668 372 654 C404 668 426 714 426 774 V900 Z"/>
+  </g>
+
+  <g fill="#0c0908">
+    <path d="M760 806 l18 -58 l18 58 l14 0 l-32 -74 Z"/>
+    <path d="M806 816 l15 -48 l15 48 l12 0 l-27 -62 Z"/>
+    <path d="M978 836 l20 -64 l20 64 l15 0 l-35 -82 Z"/>
+    <path d="M1034 846 l14 -44 l14 44 l11 0 l-25 -58 Z"/>
+  </g>
+
+  <g fill="#0e0a09" opacity="0.9">
+    <path d="M120 694 l10 -30 l10 30 l7 0 l-17 -40 Z"/>
+    <path d="M156 702 l8 -24 l8 24 l6 0 l-14 -32 Z"/>
+  </g>
+</svg>

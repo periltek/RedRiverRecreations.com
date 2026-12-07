@@ -1,0 +1,10 @@
+{
+  "id": "events.december-calendar",
+  "version": 1,
+  "type": "html-publication",
+  "title": "What's On",
+  "entryPoint": "index.html",
+  "summary": "Markets, guided walks, and the small gatherings that make a winter weekend worth the drive.",
+  "layout": "events",
+  "updatedUtc": "2026-12-05T14:59:32.3916027Z"
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#161110">
+<title>Publication - The Red</title>
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<!-- Public testing notice (shared with the Red Web site) -->
+<link rel="stylesheet" href="../notice.css">
+<script src="../notice.js"></script>
+</head>
+<body class="reader">
+
+<header class="reader__bar">
+  <div class="wrap reader__inner">
+    <a class="reader__back" href="RedHome.html#publications"><span aria-hidden="true">&larr;</span> All publications</a>
+    <div class="reader__title">
+      <span class="tag" id="reader-tag">Publication</span>
+      <strong id="reader-title">Publication</strong>
+    </div>
+    <div class="reader__tools">
+      <span class="reader__meta" id="reader-meta"></span>
+      <a class="btn btn--line btn--small" id="reader-open" href="#" target="_blank" rel="noopener">Open full page</a>
+    </div>
+  </div>
+</header>
+
+<main class="reader__main">
+  <iframe id="reader-frame" title="Publication"></iframe>
+  <div class="reader__empty" id="reader-empty" hidden>
+    <p class="eyebrow">Publication unavailable</p>
+    <h1>That issue is not on this site yet.</h1>
+    <p>Run <strong>The Red &gt; Red Platform Editor &gt; Sync publications</strong> to mirror the app's packages, then try again.</p>
+    <p><a class="btn btn--solid" href="RedHome.html#publications">Back to all publications</a></p>
+  </div>
+  <p class="reader__note"><span id="reader-summary"></span> This is the web edition; the same package installs and reads offline in The Red app.</p>
+</main>
+
+<script src="data/publications.js"></script>
+<script src="assets/js/publication.js"></script>
+</body>
+</html>

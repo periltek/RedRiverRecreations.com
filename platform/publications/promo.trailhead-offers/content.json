@@ -1,0 +1,10 @@
+{
+  "id": "promo.trailhead-offers",
+  "version": 1,
+  "type": "html-publication",
+  "title": "Trailhead Offers",
+  "entryPoint": "index.html",
+  "summary": "Midweek cabins, hot slices, and gear you can rent instead of buying.",
+  "layout": "promo",
+  "updatedUtc": "2026-12-05T14:59:32.3869529Z"
+}

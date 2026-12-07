@@ -1,0 +1,168 @@
+{
+    "schemaVersion": 1,
+    "updatedUtc": "2026-12-07T03:20:23.9845794Z",
+    "site": {
+        "title": "The Red",
+        "eyebrow": "Red River Gorge & Natural Bridge, Kentucky",
+        "tagline": "The field guide to the Red River Gorge & Natural Bridge - the region, the app, and every issue we publish, in one place.",
+        "description": "The Red is an independent region desk and mobile field guide. Publications are built once, published here, and installed by the app, so the story reads the same wherever you find it.",
+        "notice": "Everything readable lives here in the same packages the app installs. Games and interactive CCD experiences stay in the app.",
+        "heroImage": "assets/img/hero.png",
+        "heroImageAlt": "Test"
+    },
+    "region": {
+        "name": "Red River Gorge & Natural Bridge",
+        "intro": "A sandstone gorge cut through eastern Kentucky, full of arches, ridgelines, and a small number of very good parking spaces.",
+        "description": "The Red River Gorge sits inside the Daniel Boone National Forest, about an hour southeast of Lexington. Natural Bridge, Sky Bridge, and the Sheltowee Trace anchor a network of trails that run from quiet creek bottoms to exposed ridge walks. The communities around Slade, Stanton, and Pine Ridge keep the place fed, housed, and worth the drive.",
+        "fieldNote": "Conditions change faster than any page. Nada Tunnel can drop to one lane at dawn, seasonal restrooms lock until spring, and ice lingers on shaded rock. Check before you drive out.",
+        "seasonTitle": "Winter on the ridge",
+        "seasonBody": "Short days, quiet trails, and the best light of the year on the sandstone. The overlooks open up when the leaves are gone, parking gets easier, and a thermos tastes better at the end of a cold mile.",
+        "image": "assets/img/contours.svg",
+        "imageAlt": "Layered contour lines of the Red River Gorge",
+        "highlights": [
+            {
+                "name": "Natural Bridge",
+                "note": "The classic loop, best early before the midday crowd."
+            },
+            {
+                "name": "Sky Bridge",
+                "note": "A short arch walk with a big payoff. Wet rock on the descent."
+            },
+            {
+                "name": "Auxier Ridge",
+                "note": "Exposed and beautiful. Add a layer for the wind."
+            },
+            {
+                "name": "Muir Valley",
+                "note": "Climber-owned land. Sign the waiver, follow parking rules."
+            },
+            {
+                "name": "Nada Tunnel",
+                "note": "One lane, low light, no stopping inside."
+            },
+            {
+                "name": "Sheltowee Trace",
+                "note": "The long trail through it all, dependable in winter."
+            }
+        ],
+        "knowBefore": [
+            "Park only in marked pullouts. Shoulder parking gets ticketed and blocks emergency access.",
+            "Pack out everything, coffee cups and orange peels included. Winter decomposition is slow.",
+            "Cell service is patchy. Download what you need before the tunnel.",
+            "Ice and wet rock are the real hazard in winter. Traction and a turn-around plan matter more than mileage.",
+            "Muir Valley is private land. Waivers and rules apply at the gate."
+        ]
+    },
+    "app": {
+        "name": "The Red",
+        "status": "In development",
+        "summary": "A mobile field guide for the gorge that keeps working after the signal drops. Region notes, local offers, events, and every publication - installed once, updated without a store release.",
+        "note": "Android and iOS builds are in development. Release notes land on Facebook first.",
+        "platforms": [
+            "Android",
+            "iOS"
+        ],
+        "features": [
+            {
+                "title": "Reads offline",
+                "body": "Newsletters, guides, events, and offers stay on the device. No signal, no problem."
+            },
+            {
+                "title": "Updates without the store",
+                "body": "New issues arrive through the content system, not a full app release."
+            },
+            {
+                "title": "One region desk",
+                "body": "Trails, access notes, and local businesses in the same place."
+            },
+            {
+                "title": "Built for the trailhead",
+                "body": "Fast, quiet screens that read in bright sun and cold hands."
+            }
+        ]
+    },
+    "presences": [
+        {
+            "key": "kofi",
+            "label": "Ko-fi",
+            "handle": "@thereddeveloper",
+            "url": "https://ko-fi.com/thereddeveloper",
+            "note": "Support the work and keep the region coverage independent."
+        },
+        {
+            "key": "facebook",
+            "label": "Facebook",
+            "handle": "The Red Mobile",
+            "url": "https://www.facebook.com/TheRedMobile/",
+            "note": "Release notes, test builds, and day-to-day updates."
+        },
+        {
+            "key": "youtube",
+            "label": "RRG TV",
+            "handle": "@RedRiverRecs",
+            "url": "https://www.youtube.com/@RedRiverRecs",
+            "note": "Field footage and short films from the Red River Gorge."
+        }
+    ],
+    "projects": [
+        {
+            "kind": "Mobile app",
+            "title": "The Red",
+            "summary": "The field guide for the Red River Gorge, with offline publications and live region notes.",
+            "status": "In development",
+            "label": "Follow along",
+            "url": "#connect"
+        },
+        {
+            "kind": "Tooling",
+            "title": "HTML Content System",
+            "summary": "The publishing pipeline behind every issue: authored once, validated, signed, and installed by the app or read on this site.",
+            "status": "In use",
+            "label": "Read the guide",
+            "url": "downloads/the-red-content-system-user-guide.pdf"
+        },
+        {
+            "kind": "Channel",
+            "title": "RRG TV",
+            "summary": "Field footage and short films from the gorge, published under Red River Recs.",
+            "status": "Ongoing",
+            "label": "Watch on YouTube",
+            "url": "https://www.youtube.com/@RedRiverRecs"
+        }
+    ],
+    "updates": [
+        {
+            "date": "2026-12-06",
+            "title": "The Red opens its public home",
+            "body": "The region, the app, and every publication now share one address. This site reads the same content packages the app installs, so an issue looks the same in the browser and on the trail."
+        },
+        {
+            "date": "2026-12-05",
+            "title": "December publications published",
+            "body": "Four issues are live: the December newsletter, a first-trail guide, the events calendar, and the winter offers sheet."
+        },
+        {
+            "date": "2026-12-04",
+            "title": "A cleaner foundation for the app",
+            "body": "Old CCD scenes and their scripts are out. The app now boots from a single test scene wired to the content system."
+        }
+    ],
+    "offer": {
+        "eyebrow": "From this month's offers",
+        "title": "Trailhead Offers",
+        "summary": "Midweek cabins, hot slices, and gear you can rent instead of buying. Valid through January 31.",
+        "buttonLabel": "Read the offers",
+        "publicationId": "promo.trailhead-offers"
+    },
+    "publications": {
+        "intro": "Every issue below is the exact package the app downloads - same layout, same words, same files. Read it here, or install it in the app and take it off-grid.",
+        "webNote": "These run in the browser from the same self-contained packages. No account needed.",
+        "appOnlyNote": "Games, CCD scenes, and native experiences are not reproduced here. That is what the app is for."
+    },
+    "listings": {
+        "eyebrow": "Public directory",
+        "intro": "Hours, contact details, directions and this week's offers, published by the businesses themselves.",
+        "note": "Every listing is a Public Listing page: the same HTML the app reads, so the details match wherever you look them up.",
+        "searchPlaceholder": "Pizza, firewood, rentals, open late..."
+    }
+}

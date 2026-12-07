@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#161110">
+<title>Business directory - The Red</title>
+<meta name="description" content="Look up local businesses in the Red River Gorge: hours, contact details, directions, promotions, events and offers.">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/directory.css">
+<!-- Public testing notice (shared with the Red Web site) -->
+<link rel="stylesheet" href="../notice.css">
+<script src="../notice.js"></script>
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="RedHome.html" aria-label="The Red, home">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 27V17c0-6 4.9-11 11-11s11 5 11 11v10h-5V17c0-3.3-2.7-6-6-6s-6 2.7-6 6v10z"/></svg></span>
+      <span class="brand__text">THE RED</span>
+      <span class="brand__sub">Red River Gorge</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="RedHome.html#publications">Publications</a>
+      <a href="listings.html" aria-current="page">Directory</a>
+      <a href="RedHome.html#region">The region</a>
+      <a href="RedHome.html#app">The app</a>
+      <a href="RedHome.html#projects">Projects</a>
+      <a href="RedHome.html#connect">Connect</a>
+    </nav>
+    <a class="btn btn--ghost topbar__cta" data-presence="kofi" href="https://ko-fi.com/thereddeveloper">Support</a>
+  </div>
+</header>
+
+<main>
+
+  <section class="lookup">
+    <div class="wrap">
+      <p class="eyebrow"><span class="pip" aria-hidden="true"></span><span data-listings="eyebrow">Public directory</span></p>
+      <h1>Look up a business<br><em>before the tunnel.</em></h1>
+      <p class="lede" data-listings="intro">Hours, phone numbers, directions and what is on this week, published by the businesses themselves.</p>
+
+      <form class="lookup__form" id="lookup-form" role="search" action="listings.html" method="get">
+        <label class="lookup__search" for="lookup-q">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg>
+          <input id="lookup-q" name="q" type="search" placeholder="Pizza, firewood, rentals, open late&hellip;" aria-label="Search the business directory" autocomplete="off">
+        </label>
+        <select class="lookup__mode" id="lookup-mode" name="mode" aria-label="How to match your search">
+          <option value="all">Match any field</option>
+          <option value="name">Business name</option>
+          <option value="category">Category &amp; tags</option>
+          <option value="description">Description</option>
+        </select>
+        <button class="btn btn--solid" type="submit">Search</button>
+      </form>
+
+      <p class="lookup__hint" data-listings="note">Every listing below is a Public Listing page: the same HTML the app reads, so the details match wherever you look them up.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="results">
+    <div class="wrap">
+      <div class="lookup__controls">
+        <div class="chips" id="lookup-categories" role="group" aria-label="Filter by category"></div>
+        <div class="lookup__features" role="group" aria-label="Filter by what a listing includes">
+          <span class="lookup__features-label">Show only</span>
+          <label class="feature-toggle"><input type="checkbox" id="feature-offers" data-feature="offers"> Offers</label>
+          <label class="feature-toggle"><input type="checkbox" id="feature-events" data-feature="events"> Events</label>
+          <label class="feature-toggle"><input type="checkbox" id="feature-media" data-feature="media"> Video &amp; interactive</label>
+        </div>
+      </div>
+
+      <div class="lookup__status">
+        <p class="lookup__count" id="lookup-count" aria-live="polite">Loading businesses&hellip;</p>
+        <a class="lookup__reset" href="listings.html" id="lookup-reset">Clear filters</a>
+      </div>
+
+      <div class="business-grid" id="business-grid"></div>
+      <p class="empty" id="lookup-empty" hidden></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand brand--footer" href="RedHome.html">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 27V17c0-6 4.9-11 11-11s11 5 11 11v10h-5V17c0-3.3-2.7-6-6-6s-6 2.7-6 6v10z"/></svg></span>
+        <span class="brand__text">THE RED</span>
+      </a>
+      <p data-site="description">The Red is an independent region desk and mobile field guide.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="RedHome.html#publications">Publications</a>
+      <a href="listings.html">Business directory</a>
+      <a href="RedHome.html#region">The region</a>
+      <a href="RedHome.html#app">The app</a>
+      <a href="RedHome.html#projects">Projects</a>
+      <a href="RedHome.html#connect">Connect</a>
+    </nav>
+    <div class="footer__legal">
+      <p>Independent project covering the Red River Gorge &amp; Natural Bridge, Kentucky. Not affiliated with the U.S. Forest Service or Kentucky State Parks. Business details are published by each business.</p>
+      <p>&copy; <span id="year">2026</span> The Red.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="data/platform.js"></script>
+<script src="data/listings.js"></script>
+<script src="assets/js/listings.js"></script>
+</body>
+</html>

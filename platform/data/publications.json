@@ -1,0 +1,65 @@
+{
+    "schemaVersion": 1,
+    "generatedUtc": "2026-12-07T03:20:24.0502993Z",
+    "manifestVersion": "2026.12.05.145932",
+    "appVersion": "1.0.0",
+    "source": "ContentRoot/manifest.json",
+    "packages": [
+        {
+            "id": "newsletter.december-2026",
+            "version": 1,
+            "type": "html-publication",
+            "title": "December at the Gorge",
+            "summary": "Short days, quiet trails, and the best light of the year on the sandstone.",
+            "layout": "feature",
+            "label": "Newsletter",
+            "entryPoint": "index.html",
+            "sizeBytes": 6278,
+            "sha256": "4220bf0cfe3e842ad3f5e51428af1cb40f815843ee647966e221b87b750dc399",
+            "updatedUtc": "2026-12-05T14:59:32.3737088Z",
+            "webPath": "publications/newsletter.december-2026/index.html"
+        },
+        {
+            "id": "guide.hiking-basics",
+            "version": 1,
+            "type": "html-publication",
+            "title": "First Trail, Done Right",
+            "summary": "Five habits that make a short hike feel easy and leave the place better than you found it.",
+            "layout": "guide",
+            "label": "Guide",
+            "entryPoint": "index.html",
+            "sizeBytes": 6167,
+            "sha256": "d617e3eac43da43fbd7352107d0f80b103f75ad62ceffce860b43ef44fbb7a22",
+            "updatedUtc": "2026-12-05T14:59:32.3831563Z",
+            "webPath": "publications/guide.hiking-basics/index.html"
+        },
+        {
+            "id": "events.december-calendar",
+            "version": 1,
+            "type": "html-publication",
+            "title": "What's On",
+            "summary": "Markets, guided walks, and the small gatherings that make a winter weekend worth the drive.",
+            "layout": "events",
+            "label": "Events",
+            "entryPoint": "index.html",
+            "sizeBytes": 5895,
+            "sha256": "19f5a40f56c8e0aedf69310d58386ba3ae3dc5ead101f0859b06f65d084051d5",
+            "updatedUtc": "2026-12-05T14:59:32.3916027Z",
+            "webPath": "publications/events.december-calendar/index.html"
+        },
+        {
+            "id": "promo.trailhead-offers",
+            "version": 1,
+            "type": "html-publication",
+            "title": "Trailhead Offers",
+            "summary": "Midweek cabins, hot slices, and gear you can rent instead of buying.",
+            "layout": "promo",
+            "label": "Offers",
+            "entryPoint": "index.html",
+            "sizeBytes": 5966,
+            "sha256": "ad3958abb963727b4949dd26c91a0e8743895531d520d5f7d4ee962211fd9f3c",
+            "updatedUtc": "2026-12-05T14:59:32.3869529Z",
+            "webPath": "publications/promo.trailhead-offers/index.html"
+        }
+    ]
+}

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#161110">
+<title>The Red - Red River Gorge &amp; Natural Bridge</title>
+<meta name="description" content="The field guide to the Red River Gorge and Natural Bridge: region notes, the app, publications, offers, and projects.">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/directory.css">
+<!-- Public testing notice (shared with the Red Web site) -->
+<link rel="stylesheet" href="../notice.css">
+<script src="../notice.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="RedHome.html" aria-label="The Red, home">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 27V17c0-6 4.9-11 11-11s11 5 11 11v10h-5V17c0-3.3-2.7-6-6-6s-6 2.7-6 6v10z"/></svg></span>
+      <span class="brand__text">THE RED</span>
+      <span class="brand__sub">Red River Gorge</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#publications">Publications</a>
+      <a href="listings.html">Directory</a>
+      <a href="#region">The region</a>
+      <a href="#app">The app</a>
+      <a href="#projects">Projects</a>
+      <a href="#updates">Updates</a>
+      <a href="#connect">Connect</a>
+    </nav>
+    <a class="btn btn--ghost topbar__cta" data-presence="kofi" href="https://ko-fi.com/thereddeveloper">Support</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="pip" aria-hidden="true"></span><span data-site="eyebrow">Red River Gorge &amp; Natural Bridge, Kentucky</span></p>
+        <h1>Everything <em>Red</em>,<br>in one place.</h1>
+        <p class="lede" data-site="tagline">The field guide to the Red River Gorge &amp; Natural Bridge - the region, the app, and every issue we publish, in one place.</p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="#publications">Read the latest</a>
+          <a class="btn btn--line" href="#region">Explore the region</a>
+        </div>
+        <p class="hero__note" data-site="notice">Everything readable lives here in the same packages the app installs. Games and interactive CCD experiences stay in the app.</p>
+      </div>
+      <figure class="hero__plate">
+        <img data-hero-image src="assets/img/gorge.svg" alt="Layered ridgelines and a sandstone arch at dusk in the Red River Gorge" width="1200" height="900">
+        <figcaption class="plate-card">
+          <span class="plate-card__label">Publishing now</span>
+          <strong id="hero-latest-title">December at the Gorge</strong>
+          <a id="hero-latest-link" href="publication.html?id=newsletter.december-2026">Read online <span aria-hidden="true">&rarr;</span></a>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <dl class="strip">
+        <div><dt>Region desk</dt><dd>Red River Gorge, KY</dd></div>
+        <div><dt>Publications</dt><dd id="stat-publications">-</dd></div>
+        <div><dt>App manifest</dt><dd id="stat-manifest">-</dd></div>
+        <div><dt>Platforms</dt><dd id="stat-platforms">Android &amp; iOS</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="publications">
+    <div class="wrap">
+      <header class="section__head">
+        <div>
+          <p class="eyebrow">Same packages as the app</p>
+          <h2>This month from The Red</h2>
+        </div>
+        <p class="section__note" data-pubs="intro">Every issue below is the exact package the app downloads.</p>
+      </header>
+
+      <div class="chips" id="pub-filters" role="group" aria-label="Filter publications"></div>
+      <div class="pub-grid" id="pub-grid" aria-live="polite">
+        <p class="empty">Loading publications&hellip;</p>
+      </div>
+
+      <aside class="split-note">
+        <p><span class="split-note__label">Web edition</span><span data-pubs="webNote"></span></p>
+        <p><span class="split-note__label">App only</span><span data-pubs="appOnlyNote"></span></p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--directory" id="directory">
+    <div class="wrap directory-teaser">
+      <div>
+        <p class="eyebrow"><span class="pip" aria-hidden="true"></span><span data-listings="eyebrow">Public directory</span></p>
+        <h2>Who is open,<br>and where.</h2>
+        <p class="lede" data-listings="intro">Hours, contact details, directions and this week's offers, published by the businesses themselves.</p>
+        <form class="directory-teaser__form" action="listings.html" method="get" role="search">
+          <input id="directory-q" name="q" type="search" placeholder="Pizza, firewood, rentals, open late&hellip;" aria-label="Search the business directory" autocomplete="off">
+          <button class="btn btn--solid" type="submit">Look up</button>
+        </form>
+        <p class="directory-teaser__note"><a href="listings.html">Browse every listing</a> &mdash; filter by category, or search by name, word or description. The same Public Listing pages the app reads.</p>
+      </div>
+      <aside class="directory-teaser__panel">
+        <div class="directory-teaser__stat">
+          <strong id="directory-count">-</strong>
+          <span id="directory-count-label">businesses listed</span>
+        </div>
+        <div class="directory-teaser__cats" id="directory-cats"></div>
+        <div class="directory-teaser__featured" id="directory-featured" hidden>
+          <span>Newest listing</span>
+          <strong id="directory-featured-name"></strong>
+          <a id="directory-featured-link" href="listings.html">Open listing &rarr;</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--paper" id="region">
+    <div class="wrap">
+      <header class="section__head section__head--stack">
+        <p class="eyebrow eyebrow--dark">The region</p>
+        <h2 data-region="name">Red River Gorge &amp; Natural Bridge</h2>
+        <p class="section__note" data-region="intro">A sandstone gorge cut through eastern Kentucky.</p>
+      </header>
+
+      <div class="region__grid">
+        <figure class="region__art">
+          <img data-region-image src="assets/img/contours.svg" alt="Layered contour lines of the gorge" aria-hidden="true">
+          <figcaption data-region="description"></figcaption>
+        </figure>
+        <div class="region__places">
+          <h3>Where to start</h3>
+          <ul class="place-list" id="region-highlights"></ul>
+          <div class="field-note">
+            <span class="field-note__label">Field note</span>
+            <p data-region="fieldNote"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="region__lower">
+        <div>
+          <h3>Know before you go</h3>
+          <ul class="check-list" id="region-know"></ul>
+        </div>
+        <div class="season-card">
+          <p class="eyebrow eyebrow--dark">Season</p>
+          <h3 data-region="seasonTitle">Winter on the ridge</h3>
+          <p data-region="seasonBody"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--app" id="app">
+    <div class="wrap app__grid">
+      <div class="app__copy">
+        <p class="eyebrow">The app</p>
+        <h2 data-app="name">The Red</h2>
+        <p class="lede" data-app="summary"></p>
+        <ul class="feature-list" id="app-features"></ul>
+        <div class="app__meta">
+          <span class="tag tag--live" id="app-status">In development</span>
+          <span id="app-platforms">Android &middot; iOS</span>
+        </div>
+        <p class="app__note" data-app="note"></p>
+        <div class="app__cta">
+          <a class="btn btn--solid" href="#connect">Follow development</a>
+          <a class="btn btn--line" data-presence="facebook" href="https://www.facebook.com/TheRedMobile/">Facebook</a>
+        </div>
+      </div>
+      <figure class="phone">
+        <div class="phone__screen">
+          <iframe id="app-preview" title="Live preview of a publication package" loading="lazy" scrolling="no" tabindex="-1"></iframe>
+        </div>
+        <figcaption>Live preview of a real publication package.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="offers">
+    <div class="wrap offer-panel">
+      <div>
+        <p class="eyebrow" data-offer="eyebrow">From this month's offers</p>
+        <h2 data-offer="title">Trailhead Offers</h2>
+        <p data-offer="summary"></p>
+      </div>
+      <a class="btn btn--solid" id="offer-link" href="#publications">Read the offers</a>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="wrap">
+      <header class="section__head">
+        <div>
+          <p class="eyebrow">Projects &amp; resources</p>
+          <h2>What we build</h2>
+        </div>
+        <p class="section__note">The app, the publishing system behind it, and the channel that documents the place.</p>
+      </header>
+      <div class="project-grid" id="project-grid"></div>
+    </div>
+  </section>
+
+  <section class="section section--updates" id="updates">
+    <div class="wrap">
+      <header class="section__head">
+        <div>
+          <p class="eyebrow">Dispatches</p>
+          <h2>Platform updates</h2>
+        </div>
+        <p class="section__note">Changes to the app, the content system, and the region desk. Newest first.</p>
+      </header>
+      <div class="timeline" id="updates-list"></div>
+    </div>
+  </section>
+
+  <section class="section section--connect" id="connect">
+    <div class="wrap">
+      <header class="section__head">
+        <div>
+          <p class="eyebrow">Elsewhere</p>
+          <h2>Find The Red</h2>
+        </div>
+        <p class="section__note">The same work, in the places you already follow.</p>
+      </header>
+      <div class="connect-grid" id="connect-grid"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand brand--footer" href="RedHome.html">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 27V17c0-6 4.9-11 11-11s11 5 11 11v10h-5V17c0-3.3-2.7-6-6-6s-6 2.7-6 6v10z"/></svg></span>
+        <span class="brand__text">THE RED</span>
+      </a>
+      <p data-site="description">The Red is an independent region desk and mobile field guide.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="#publications">Publications</a>
+      <a href="listings.html">Business directory</a>
+      <a href="#region">The region</a>
+      <a href="#app">The app</a>
+      <a href="#projects">Projects</a>
+      <a href="#updates">Updates</a>
+      <a href="#connect">Connect</a>
+    </nav>
+    <div class="footer__legal">
+      <p>Independent project covering the Red River Gorge &amp; Natural Bridge, Kentucky. Not affiliated with the U.S. Forest Service or Kentucky State Parks.</p>
+      <p>&copy; <span id="year">2026</span> The Red. <span id="footer-manifest">Manifest -</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="data/platform.js"></script>
+<script src="data/publications.js"></script>
+<script src="data/listings.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

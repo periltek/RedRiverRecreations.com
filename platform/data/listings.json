@@ -1,0 +1,144 @@
+{
+    "schemaVersion": 1,
+    "generatedUtc": "2026-12-07T03:20:24.1418227Z",
+    "source": "ContentRoot/listings",
+    "listings": [
+        {
+            "id": "miguels-pizza",
+            "name": "Miguel's Pizza",
+            "category": "Food & drink",
+            "tags": [
+                "pizza",
+                "camping",
+                "climbers",
+                "family",
+                "late hours"
+            ],
+            "summary": "Wood-fired pizza, a bunkhouse and the long table where the gorge compares notes.",
+            "intro": "A climber-run institution on KY-11, minutes from Natural Bridge. Pizzas come out of the oven until close, the porch is heated in winter, and nobody minds muddy boots. Arrive early on weekends or plan to wait with a drink.",
+            "address": "1890 Natural Bridge Rd, Slade, KY 41364",
+            "directions": "On KY-11 about a mile north of Natural Bridge State Resort Park. Parking is gravel, tight on Saturday nights, and the overflow lot is a short walk.",
+            "phone": "(606) 663-4008",
+            "email": "",
+            "website": "https://miguels.pizza",
+            "hours": [
+                {
+                    "days": "Sun - Thu",
+                    "time": "11am - 9pm"
+                },
+                {
+                    "days": "Fri - Sat",
+                    "time": "11am - 10pm"
+                }
+            ],
+            "photos": [
+                {
+                    "src": "photos/evening-counter.jpg",
+                    "alt": "The open-air pizza counter at dusk with climbers at picnic tables"
+                }
+            ],
+            "promotions": [
+                {
+                    "title": "Midweek pie and bunk",
+                    "body": "A large pizza and a bunk for two on Tuesday and Wednesday nights.",
+                    "until": "February 26"
+                }
+            ],
+            "events": [
+                {
+                    "date": "2026-12-12",
+                    "title": "Trail crew coffee night",
+                    "body": "Free coffee for anyone who signs up for a winter trail day. Porch, 6pm."
+                },
+                {
+                    "date": "2026-12-31",
+                    "title": "New Year's at the long table",
+                    "body": "Kitchen stays open late. Bring a story from the year, not a cover charge."
+                }
+            ],
+            "offers": [
+                {
+                    "title": "Volunteer discount",
+                    "body": "Ten percent off for trail crew and search-and-rescue volunteers, any day.",
+                    "until": "Ongoing"
+                }
+            ],
+            "media": [
+                {
+                    "kind": "video",
+                    "title": "A winter evening at Miguel's",
+                    "url": "https://www.youtube.com/@RedRiverRecs",
+                    "note": "Field footage from RRG TV."
+                }
+            ],
+            "packageId": "",
+            "packageLabel": "",
+            "updatedUtc": "2026-12-06T23:32:22.1537507Z"
+        },
+        {
+            "id": "trailhead-outfitters",
+            "name": "Trailhead Outfitters",
+            "category": "Gear & rentals",
+            "tags": [
+                "rentals",
+                "gear",
+                "firewood",
+                "permits",
+                "conditions"
+            ],
+            "summary": "Rentals, firewood and the last honest weather report before the tunnel.",
+            "intro": "Paddles, packs, traction spikes and a wood stove that is usually lit. Staff walk the gorge most weeks, so the conditions board is worth reading before you commit to a plan.",
+            "address": "45 Campton Rd, Slade, KY 41364",
+            "directions": "Just off KY-15 at the Slade junction, before the turn toward Nada Tunnel. Look for the porch and the stacked firewood.",
+            "phone": "(606) 663-2001",
+            "email": "hello@trailheadoutfitters.example",
+            "website": "",
+            "hours": [
+                {
+                    "days": "Mon - Fri",
+                    "time": "8am - 6pm"
+                },
+                {
+                    "days": "Sat - Sun",
+                    "time": "7am - 7pm"
+                },
+                {
+                    "days": "Holidays",
+                    "time": "Call ahead"
+                }
+            ],
+            "photos": [
+                {
+                    "src": "photos/porch.jpg",
+                    "alt": "The covered porch of a roadside outfitter with firewood and rental paddles"
+                }
+            ],
+            "promotions": [
+                {
+                    "title": "Winter traction bundle",
+                    "body": "Spikes, poles and a headlamp for one weekend rate.",
+                    "until": "March 1"
+                }
+            ],
+            "events": [],
+            "offers": [
+                {
+                    "title": "Two-for-one firewood",
+                    "body": "Two bundles for the price of one with any rental.",
+                    "until": "January 31"
+                }
+            ],
+            "media": [
+                {
+                    "kind": "interactive",
+                    "title": "Conditions board",
+                    "url": "",
+                    "note": "Updated at the counter each morning. Ask before you drive out."
+                }
+            ],
+            "packageId": "",
+            "packageLabel": "",
+            "updatedUtc": "2026-12-06T23:32:22.1687095Z"
+        }
+    ]
+}
