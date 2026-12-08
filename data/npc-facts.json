@@ -1,17 +1,28 @@
 {
     "schemaVersion": 1,
-    "updatedUtc": "2026-12-07T18:00:00.0000000Z",
+    "updatedUtc": "2026-12-07T20:15:38.1273884Z",
     "facts": [
         {
             "id": "what-is-the-red",
             "question": "What is The Red?",
             "answer": "The Red is an independent field guide to the Red River Gorge and Natural Bridge in eastern Kentucky. It covers the region, keeps a directory of local places, publishes short issues, and builds the offline app that carries all of it.",
             "category": "About",
-            "keywords": ["the red", "about", "what", "field guide", "platform", "rrg"],
+            "keywords": [
+                "the red",
+                "about",
+                "what",
+                "field guide",
+                "platform",
+                "rrg"
+            ],
             "page": "RedHome.html#region",
             "selector": "#region",
             "links": [
-                { "label": "The region", "page": "RedHome.html#region", "selector": "#region" }
+                {
+                    "label": "The region",
+                    "page": "RedHome.html#region",
+                    "selector": "#region"
+                }
             ]
         },
         {
@@ -19,12 +30,28 @@
             "question": "Is The Red app available yet?",
             "answer": "The app is in development and is being tested on Android first, with iOS planned after. The website is fully readable now with no account and no download. Release notes go up on the Facebook page as each piece lands.",
             "category": "App",
-            "keywords": ["app", "download", "android", "ios", "release", "available", "beta"],
+            "keywords": [
+                "app",
+                "download",
+                "android",
+                "ios",
+                "release",
+                "available",
+                "beta"
+            ],
             "page": "RedHome.html#app",
             "selector": "#app",
             "links": [
-                { "label": "The app", "page": "RedHome.html#app", "selector": "#app" },
-                { "label": "Follow development", "page": "RedHome.html#connect", "selector": "#connect" }
+                {
+                    "label": "The app",
+                    "page": "RedHome.html#app",
+                    "selector": "#app"
+                },
+                {
+                    "label": "Follow development",
+                    "page": "RedHome.html#connect",
+                    "selector": "#connect"
+                }
             ]
         },
         {
@@ -32,11 +59,22 @@
             "question": "Does The Red work without a signal?",
             "answer": "That is the point of the app. Once an issue or a directory page has been downloaded, it stays on the phone and opens at the trailhead with no service. Download at least one update before you head into the gorge so the first copy is stored.",
             "category": "App",
-            "keywords": ["offline", "signal", "service", "download", "cache", "no internet"],
+            "keywords": [
+                "offline",
+                "signal",
+                "service",
+                "download",
+                "cache",
+                "no internet"
+            ],
             "page": "RedHome.html#app",
             "selector": "#app",
             "links": [
-                { "label": "Offline app", "page": "RedHome.html#app", "selector": "#app" }
+                {
+                    "label": "Offline app",
+                    "page": "RedHome.html#app",
+                    "selector": "#app"
+                }
             ]
         },
         {
@@ -44,11 +82,21 @@
             "question": "How do I get new issues in the app?",
             "answer": "Open the app while you have a connection and let it check for updates. New publications and directory changes arrive without a store update. The current issue is always the newest card in the publications section.",
             "category": "App",
-            "keywords": ["update", "new issue", "refresh", "content", "download"],
+            "keywords": [
+                "update",
+                "new issue",
+                "refresh",
+                "content",
+                "download"
+            ],
             "page": "RedHome.html#publications",
             "selector": "#publications",
             "links": [
-                { "label": "Publications", "page": "RedHome.html#publications", "selector": "#publications" }
+                {
+                    "label": "Publications",
+                    "page": "RedHome.html#publications",
+                    "selector": "#publications"
+                }
             ]
         },
         {
@@ -56,11 +104,22 @@
             "question": "How hard is the Natural Bridge trail?",
             "answer": "The classic Natural Bridge loop is a short but steady climb with a big payoff, and it gets busy by midday. Start early, wear shoes with grip, and give yourself time on the rock steps when they are wet. Check the trailhead page before you go for current access notes.",
             "category": "Trails",
-            "keywords": ["natural bridge", "trail", "hike", "loop", "difficulty", "stairs"],
+            "keywords": [
+                "natural bridge",
+                "trail",
+                "hike",
+                "loop",
+                "difficulty",
+                "stairs"
+            ],
             "page": "RedHome.html#region",
             "selector": "#region",
             "links": [
-                { "label": "Where to start", "page": "RedHome.html#region", "selector": "#region-highlights" }
+                {
+                    "label": "Where to start",
+                    "page": "RedHome.html#region",
+                    "selector": "#region-highlights"
+                }
             ]
         },
         {
@@ -68,11 +127,21 @@
             "question": "What should I know about Sky Bridge?",
             "answer": "Sky Bridge is a short arch walk with a large payoff and a slick descent when the rock is wet. It is a good first stop if you are short on daylight. Keep off signed closures and watch your footing on the way down.",
             "category": "Trails",
-            "keywords": ["sky bridge", "arch", "short hike", "wet", "trail"],
+            "keywords": [
+                "sky bridge",
+                "arch",
+                "short hike",
+                "wet",
+                "trail"
+            ],
             "page": "RedHome.html#region",
             "selector": "#region",
             "links": [
-                { "label": "Where to start", "page": "RedHome.html#region", "selector": "#region-highlights" }
+                {
+                    "label": "Where to start",
+                    "page": "RedHome.html#region",
+                    "selector": "#region-highlights"
+                }
             ]
         },
         {
@@ -80,11 +149,22 @@
             "question": "Is Auxier Ridge a good winter hike?",
             "answer": "Auxier Ridge is exposed and beautiful, and it feels colder than the trailhead because of the wind. Add a layer, carry traction for icy patches after a hard freeze, and turn around if the exposure feels bigger than the reward.",
             "category": "Trails",
-            "keywords": ["auxier", "ridge", "winter", "wind", "exposed", "ice"],
+            "keywords": [
+                "auxier",
+                "ridge",
+                "winter",
+                "wind",
+                "exposed",
+                "ice"
+            ],
             "page": "RedHome.html#region",
             "selector": "#region",
             "links": [
-                { "label": "Winter on the ridge", "page": "RedHome.html#region", "selector": "#region" }
+                {
+                    "label": "Winter on the ridge",
+                    "page": "RedHome.html#region",
+                    "selector": "#region"
+                }
             ]
         },
         {
@@ -92,11 +172,22 @@
             "question": "Can I just park and climb at Muir Valley?",
             "answer": "Muir Valley is private, climber-owned land. Sign the waiver, follow the parking rules, and stay on the established approach. It is a privilege, not a public park, so treat the gate and the neighbors accordingly.",
             "category": "Access",
-            "keywords": ["muir valley", "climb", "climbing", "waiver", "parking", "private"],
+            "keywords": [
+                "muir valley",
+                "climb",
+                "climbing",
+                "waiver",
+                "parking",
+                "private"
+            ],
             "page": "RedHome.html#region",
             "selector": "#region",
             "links": [
-                { "label": "Know before you go", "page": "RedHome.html#region", "selector": "#region-know" }
+                {
+                    "label": "Know before you go",
+                    "page": "RedHome.html#region",
+                    "selector": "#region-know"
+                }
             ]
         },
         {
@@ -104,11 +195,21 @@
             "question": "What is the deal with Nada Tunnel?",
             "answer": "Nada Tunnel is one lane, low light, and no stopping inside. It can drop to one lane at dawn in winter, so take your time and do not stop for photos in the tunnel. Headlights on, patience on.",
             "category": "Access",
-            "keywords": ["nada tunnel", "tunnel", "one lane", "driving", "road"],
+            "keywords": [
+                "nada tunnel",
+                "tunnel",
+                "one lane",
+                "driving",
+                "road"
+            ],
             "page": "RedHome.html#region",
             "selector": "#region",
             "links": [
-                { "label": "Field note", "page": "RedHome.html#region", "selector": "#region" }
+                {
+                    "label": "Field note",
+                    "page": "RedHome.html#region",
+                    "selector": "#region"
+                }
             ]
         },
         {
@@ -116,11 +217,22 @@
             "question": "What are winter conditions like in the gorge?",
             "answer": "Short days, quiet trails, and the best light of the year on the sandstone. Ice and wet rock are the real hazards, not mileage. Carry traction, start early, and have a turn-around plan. Seasonal restrooms may be locked until spring.",
             "category": "Conditions",
-            "keywords": ["winter", "ice", "snow", "cold", "conditions", "restroom"],
+            "keywords": [
+                "winter",
+                "ice",
+                "snow",
+                "cold",
+                "conditions",
+                "restroom"
+            ],
             "page": "RedHome.html#region",
             "selector": "#region",
             "links": [
-                { "label": "Winter on the ridge", "page": "RedHome.html#region", "selector": "#region" }
+                {
+                    "label": "Winter on the ridge",
+                    "page": "RedHome.html#region",
+                    "selector": "#region"
+                }
             ]
         },
         {
@@ -128,11 +240,22 @@
             "question": "Where am I allowed to park?",
             "answer": "Park only in marked pullouts. Shoulder parking gets ticketed and blocks emergency access. If a lot is full, pick another trailhead instead of making one. The same rule applies at Muir Valley and at the popular arch trailheads.",
             "category": "Access",
-            "keywords": ["parking", "park", "pullout", "shoulder", "lot", "ticket"],
+            "keywords": [
+                "parking",
+                "park",
+                "pullout",
+                "shoulder",
+                "lot",
+                "ticket"
+            ],
             "page": "RedHome.html#region",
             "selector": "#region-know",
             "links": [
-                { "label": "Know before you go", "page": "RedHome.html#region", "selector": "#region-know" }
+                {
+                    "label": "Know before you go",
+                    "page": "RedHome.html#region",
+                    "selector": "#region-know"
+                }
             ]
         },
         {
@@ -140,11 +263,22 @@
             "question": "Will I have cell service in the gorge?",
             "answer": "Service is patchy. Download the issue, the map, and any directory pages you need before you reach the tunnel. The app is built to keep working after the signal drops; the website is not.",
             "category": "Conditions",
-            "keywords": ["cell", "service", "signal", "phone", "reception", "offline"],
+            "keywords": [
+                "cell",
+                "service",
+                "signal",
+                "phone",
+                "reception",
+                "offline"
+            ],
             "page": "RedHome.html#app",
             "selector": "#app",
             "links": [
-                { "label": "The offline app", "page": "RedHome.html#app", "selector": "#app" }
+                {
+                    "label": "The offline app",
+                    "page": "RedHome.html#app",
+                    "selector": "#app"
+                }
             ]
         },
         {
@@ -152,11 +286,23 @@
             "question": "Where can I eat around the gorge?",
             "answer": "Start with the business directory and filter it to Food and drink. Listings carry hours, directions and any current offer, and the details come from the business, so a quick call before you drive out is always worth it. Miguel's Pizza is the long-standing climber stop on KY-11.",
             "category": "Directory",
-            "keywords": ["eat", "food", "pizza", "restaurant", "miguels", "dinner", "breakfast"],
+            "keywords": [
+                "eat",
+                "food",
+                "pizza",
+                "restaurant",
+                "miguels",
+                "dinner",
+                "breakfast"
+            ],
             "page": "listings.html",
             "selector": "#business-grid",
             "links": [
-                { "label": "Business directory", "page": "listings.html", "selector": "#business-grid" }
+                {
+                    "label": "Business directory",
+                    "page": "listings.html",
+                    "selector": "#business-grid"
+                }
             ]
         },
         {
@@ -164,11 +310,24 @@
             "question": "Can I rent gear instead of buying it?",
             "answer": "Yes, the directory has gear and rental listings. Trailhead Outfitters is the local example: packs, poles, traction and firewood, with a conditions board at the counter. Check the listing for current rental and offer details.",
             "category": "Directory",
-            "keywords": ["rent", "rental", "gear", "packs", "poles", "spikes", "firewood", "outfitter"],
+            "keywords": [
+                "rent",
+                "rental",
+                "gear",
+                "packs",
+                "poles",
+                "spikes",
+                "firewood",
+                "outfitter"
+            ],
             "page": "listings.html",
             "selector": "#business-grid",
             "links": [
-                { "label": "Gear and rentals", "page": "listings.html", "selector": "#business-grid" }
+                {
+                    "label": "Gear and rentals",
+                    "page": "listings.html",
+                    "selector": "#business-grid"
+                }
             ]
         },
         {
@@ -176,11 +335,23 @@
             "question": "How do I find a business in the directory?",
             "answer": "Open the directory and search by name, a word like pizza or firewood, or filter by category and features such as offers, events or media. Every listing opens as the same page the app reads, so the details match wherever you look them up.",
             "category": "Directory",
-            "keywords": ["directory", "business", "find", "search", "listing", "hours", "phone"],
+            "keywords": [
+                "directory",
+                "business",
+                "find",
+                "search",
+                "listing",
+                "hours",
+                "phone"
+            ],
             "page": "listings.html",
             "selector": "#lookup-q",
             "links": [
-                { "label": "Open the directory", "page": "listings.html", "selector": "#business-grid" }
+                {
+                    "label": "Open the directory",
+                    "page": "listings.html",
+                    "selector": "#business-grid"
+                }
             ]
         },
         {
@@ -188,11 +359,22 @@
             "question": "What is happening this month?",
             "answer": "The events issue is the calendar: markets, guided walks, and the small gatherings worth a winter weekend. Dates are confirmed at publish time, so open the current issue rather than an old card. Business listings also carry their own events.",
             "category": "Publications",
-            "keywords": ["events", "calendar", "what's on", "market", "happening", "this month"],
+            "keywords": [
+                "events",
+                "calendar",
+                "what's on",
+                "market",
+                "happening",
+                "this month"
+            ],
             "page": "RedHome.html#publications",
             "selector": "#pub-grid",
             "links": [
-                { "label": "This month", "page": "RedHome.html#publications", "selector": "#pub-grid" }
+                {
+                    "label": "This month",
+                    "page": "RedHome.html#publications",
+                    "selector": "#pub-grid"
+                }
             ]
         },
         {
@@ -200,11 +382,22 @@
             "question": "Are there any deals or promotions?",
             "answer": "The offers issue collects the current local promotions, and business listings carry their own offers. Offers are fulfilled by each business; The Red does not process payments or hold reservations. Check the listing before you count on a deal.",
             "category": "Publications",
-            "keywords": ["offers", "deals", "promo", "discount", "coupon", "promotion"],
+            "keywords": [
+                "offers",
+                "deals",
+                "promo",
+                "discount",
+                "coupon",
+                "promotion"
+            ],
             "page": "RedHome.html#offers",
             "selector": "#offers",
             "links": [
-                { "label": "Current offers", "page": "RedHome.html#offers", "selector": "#offers" }
+                {
+                    "label": "Current offers",
+                    "page": "RedHome.html#offers",
+                    "selector": "#offers"
+                }
             ]
         },
         {
@@ -212,11 +405,22 @@
             "question": "Where can I read the latest issue online?",
             "answer": "Every issue is on the website under This month from The Red. Open a card to read it in the browser, no account needed. The same issue is available in the app, where it is saved for offline reading.",
             "category": "Publications",
-            "keywords": ["newsletter", "issue", "read", "online", "latest", "article"],
+            "keywords": [
+                "newsletter",
+                "issue",
+                "read",
+                "online",
+                "latest",
+                "article"
+            ],
             "page": "RedHome.html#publications",
             "selector": "#pub-grid",
             "links": [
-                { "label": "Latest issues", "page": "RedHome.html#publications", "selector": "#pub-grid" }
+                {
+                    "label": "Latest issues",
+                    "page": "RedHome.html#publications",
+                    "selector": "#pub-grid"
+                }
             ]
         },
         {
@@ -224,11 +428,23 @@
             "question": "How can I support The Red?",
             "answer": "Ko-fi is the direct way: tips and donations keep the region coverage independent and the app free of third-party advertising. Sharing an issue or a listing with someone planning a trip helps just as much.",
             "category": "About",
-            "keywords": ["support", "donate", "donation", "kofi", "ko-fi", "tip", "help"],
+            "keywords": [
+                "support",
+                "donate",
+                "donation",
+                "kofi",
+                "ko-fi",
+                "tip",
+                "help"
+            ],
             "page": "RedHome.html#connect",
             "selector": "#connect",
             "links": [
-                { "label": "Connect and support", "page": "RedHome.html#connect", "selector": "#connect" }
+                {
+                    "label": "Connect and support",
+                    "page": "RedHome.html#connect",
+                    "selector": "#connect"
+                }
             ]
         },
         {
@@ -236,11 +452,24 @@
             "question": "How do I report a problem or a wrong detail?",
             "answer": "Email AppSupport@RedRiverRecreations.com with the page or listing and what looks wrong. A live bug tracker is planned. If a business detail is out of date, a quick call to the business is still the fastest check.",
             "category": "About",
-            "keywords": ["report", "problem", "bug", "issue", "wrong", "contact", "email", "support"],
+            "keywords": [
+                "report",
+                "problem",
+                "bug",
+                "issue",
+                "wrong",
+                "contact",
+                "email",
+                "support"
+            ],
             "page": "RedHome.html#connect",
             "selector": "#connect",
             "links": [
-                { "label": "Contact", "page": "RedHome.html#connect", "selector": "#connect" }
+                {
+                    "label": "Contact",
+                    "page": "RedHome.html#connect",
+                    "selector": "#connect"
+                }
             ]
         },
         {
@@ -248,11 +477,22 @@
             "question": "Is there a guide for the content system?",
             "answer": "Yes. The Red Content System user guide is a PDF linked from the projects section. It covers authoring a publication, publishing the manifest, listings, and the website sync.",
             "category": "About",
-            "keywords": ["guide", "pdf", "manual", "content system", "documentation", "how to publish"],
+            "keywords": [
+                "guide",
+                "pdf",
+                "manual",
+                "content system",
+                "documentation",
+                "how to publish"
+            ],
             "page": "RedHome.html#projects",
             "selector": "#project-grid",
             "links": [
-                { "label": "Content system guide", "page": "downloads/the-red-content-system-user-guide.pdf", "selector": "" }
+                {
+                    "label": "Content system guide",
+                    "page": "downloads/the-red-content-system-user-guide.pdf",
+                    "selector": ""
+                }
             ]
         },
         {
@@ -260,11 +500,22 @@
             "question": "What are the rules for visiting?",
             "answer": "Pack out everything, coffee cups and orange peels included; winter decomposition is slow. Stay on durable surfaces, keep your voice low near the cliffs, and respect signed closures. The gorge is a neighborhood, not a set.",
             "category": "Access",
-            "keywords": ["rules", "leave no trace", "trash", "pack out", "closures", "respect"],
+            "keywords": [
+                "rules",
+                "leave no trace",
+                "trash",
+                "pack out",
+                "closures",
+                "respect"
+            ],
             "page": "RedHome.html#region",
             "selector": "#region-know",
             "links": [
-                { "label": "Know before you go", "page": "RedHome.html#region", "selector": "#region-know" }
+                {
+                    "label": "Know before you go",
+                    "page": "RedHome.html#region",
+                    "selector": "#region-know"
+                }
             ]
         },
         {
@@ -272,7 +523,14 @@
             "question": "Who are you?",
             "answer": "I am the Red field helper: a small, offline guide that answers from The Red's approved facts and points you at the right page. I do not guess. If a fact is missing, send it in and it can be added.",
             "category": "About",
-            "keywords": ["who", "helper", "npc", "assistant", "bot", "you"],
+            "keywords": [
+                "who",
+                "helper",
+                "npc",
+                "assistant",
+                "bot",
+                "you"
+            ],
             "page": "RedHome.html#main",
             "selector": "#main",
             "links": []

@@ -1,5 +1,11 @@
 /* The Red - public business directory. Reads data/listings.js; no network calls.
-   Matching mirrors PublicListingSearch in the app: every query word must appear. */
+   Matching mirrors PublicListingSearch in the app: every query word must appear.
+
+   Two views share the same filters and result set:
+   - List (default): one category group after another, each business a scannable row.
+     The first click on a row opens an inline preview; clicking the open row again,
+     or "Open full listing", loads listing.html for the complete page.
+   - Preview mode: the photo/card grid the directory has always used. */
 (function () {
   'use strict';
 
@@ -7,6 +13,7 @@
   var platform = window.RED_PLATFORM || {};
   var copy = platform.listings || {};
   var all = Array.isArray(index.listings) ? index.listings.slice() : [];
+  var STORAGE_KEY = 'red.directory.view';
 
   all.sort(function (a, b) {
     return String(a.name || '').localeCompare(String(b.name || ''));
@@ -18,7 +25,9 @@
     category: '',
     offers: false,
     events: false,
-    media: false
+    media: false,
+    view: 'list',
+    open: {}
   };
 
   function $(selector) { return document.querySelector(selector); }
@@ -114,9 +123,39 @@
     return 'listing.html?id=' + encodeURIComponent(listing.id);
   }
 
+  function mapsUrl(listing) {
+    return listing.address
+      ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(listing.address)
+      : '';
+  }
+
+  function phoneUrl(listing) {
+    var phone = String(listing.phone || '').replace(/[^0-9+]/g, '');
+    return phone ? 'tel:' + phone : '';
+  }
+
   function badgeCount(count, singular, plural) {
     return count + ' ' + (count === 1 ? singular : plural);
   }
+
+  function element(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) { node.className = className; }
+    if (text) { node.textContent = text; }
+    return node;
+  }
+
+  function actionLink(label, href, solid) {
+    var link = element('a', 'btn ' + (solid ? 'btn--solid' : 'btn--line'), label);
+    link.href = href;
+    if (/^https?:/i.test(href)) {
+      link.target = '_blank';
+      link.rel = 'noopener';
+    }
+    return link;
+  }
+
+  // ---- Preview mode: the original photo/card grid ----------------------------
 
   function buildCard(listing) {
     var card = document.createElement('article');
@@ -194,6 +233,236 @@
     return card;
   }
 
+  // ---- List view: grouped rows with an inline preview ------------------------
+
+  function buildFacts(listing) {
+    var list = element('ul', 'dir-row__facts');
+    var rows = [
+      ['Address', listing.address],
+      ['Phone', listing.phone],
+      ['Email', listing.email],
+      ['Website', listing.website]
+    ];
+
+    rows.forEach(function (row) {
+      if (!row[1]) { return; }
+      var item = document.createElement('li');
+      item.appendChild(element('b', '', row[0]));
+      var value;
+      if (row[0] === 'Phone') {
+        value = element('a', '', row[1]);
+        value.href = phoneUrl(listing);
+      } else if (row[0] === 'Email') {
+        value = element('a', '', row[1]);
+        value.href = 'mailto:' + row[1];
+      } else if (row[0] === 'Website') {
+        value = element('a', '', row[1]);
+        value.href = row[1];
+        value.target = '_blank';
+        value.rel = 'noopener';
+      } else {
+        value = element('span', '', row[1]);
+      }
+      item.appendChild(value);
+      list.appendChild(item);
+    });
+
+    if (listing.directions) {
+      var directions = document.createElement('li');
+      directions.className = 'dir-row__directions';
+      directions.appendChild(element('b', '', 'Directions'));
+      directions.appendChild(element('span', '', listing.directions));
+      list.appendChild(directions);
+    }
+
+    return list;
+  }
+
+  function buildHours(listing) {
+    var hours = listing.hours || [];
+    if (!hours.length) { return null; }
+
+    var block = element('div', 'dir-row__hours');
+    block.appendChild(element('b', '', 'Hours'));
+    var table = element('table');
+    var body = document.createElement('tbody');
+    hours.slice(0, 6).forEach(function (entry) {
+      var row = document.createElement('tr');
+      row.appendChild(element('th', '', entry.days || ''));
+      row.appendChild(element('td', '', entry.time || ''));
+      body.appendChild(row);
+    });
+    table.appendChild(body);
+    block.appendChild(table);
+
+    if (hours.length > 6) {
+      block.appendChild(element('p', 'dir-row__more',
+        (hours.length - 6) + ' more hours rows on the full listing'));
+    }
+
+    return block;
+  }
+
+  function buildBadges(listing) {
+    var parts = [];
+    var offers = (listing.offers || []).length + (listing.promotions || []).length;
+    if (offers) { parts.push(badgeCount(offers, 'offer', 'offers')); }
+    if ((listing.events || []).length) {
+      parts.push(badgeCount(listing.events.length, 'event', 'events'));
+    }
+    if ((listing.media || []).length) { parts.push(badgeCount(listing.media.length, 'video', 'videos')); }
+    return parts.join(' \u00b7 ');
+  }
+
+  function buildPanel(listing, close) {
+    var inner = element('div', 'dir-row__panel-inner');
+
+    var story = element('div', 'dir-row__story');
+    if (listing.summary) {
+      story.appendChild(element('p', 'dir-row__lede', listing.summary));
+    }
+    if (listing.intro) {
+      story.appendChild(element('p', 'dir-row__intro', listing.intro));
+    }
+    if ((listing.tags || []).length) {
+      var tagList = element('ul', 'business-card__tags');
+      listing.tags.slice(0, 8).forEach(function (tag) {
+        tagList.appendChild(element('li', 'business-card__tag', tag));
+      });
+      story.appendChild(tagList);
+    }
+
+    var badges = buildBadges(listing);
+    if (badges) {
+      story.appendChild(element('p', 'dir-row__badges', badges));
+    }
+
+    var aside = element('div', 'dir-row__aside');
+    aside.appendChild(buildFacts(listing));
+    var hours = buildHours(listing);
+    if (hours) { aside.appendChild(hours); }
+
+    inner.appendChild(story);
+    inner.appendChild(aside);
+
+    var actions = element('div', 'dir-row__actions');
+    if (phoneUrl(listing)) { actions.appendChild(actionLink('Call', phoneUrl(listing), true)); }
+    if (mapsUrl(listing)) { actions.appendChild(actionLink('Directions', mapsUrl(listing), false)); }
+    if (listing.website) { actions.appendChild(actionLink('Website', listing.website, false)); }
+    actions.appendChild(actionLink('Open full listing', listingUrl(listing), false));
+
+    var closeButton = element('button', 'btn btn--line dir-row__close', 'Close preview');
+    closeButton.type = 'button';
+    closeButton.addEventListener('click', function (event) {
+      event.preventDefault();
+      close();
+    });
+    actions.appendChild(closeButton);
+
+    inner.appendChild(actions);
+    return inner;
+  }
+
+  function buildRow(listing) {
+    var row = element('article', 'dir-row');
+    if (listing.id) { row.setAttribute('data-listing', listing.id); }
+
+    var panelId = 'dir-panel-' + String(listing.id || Math.random())
+      .replace(/[^a-z0-9_-]+/gi, '-');
+
+    var toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'dir-row__toggle';
+    toggle.setAttribute('aria-controls', panelId);
+
+    var chevron = element('span', 'dir-row__chev');
+    chevron.setAttribute('aria-hidden', 'true');
+    toggle.appendChild(chevron);
+
+    var text = element('span', 'dir-row__text');
+    text.appendChild(element('span', 'dir-row__title', listing.name || listing.id || ''));
+    text.appendChild(element('span', 'dir-row__cat', listing.category || 'Business'));
+    if (listing.summary) {
+      text.appendChild(element('span', 'dir-row__summary', listing.summary));
+    }
+    toggle.appendChild(text);
+
+    var panel = element('div', 'dir-row__panel');
+    panel.id = panelId;
+
+    function setOpen(open) {
+      panel.hidden = !open;
+      row.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (listing.id) { state.open[listing.id] = open; }
+    }
+
+    panel.appendChild(buildPanel(listing, function () {
+      setOpen(false);
+      toggle.focus();
+    }));
+
+    setOpen(!!(listing.id && state.open[listing.id]));
+
+    toggle.addEventListener('click', function () {
+      var expanded = toggle.getAttribute('aria-expanded') === 'true';
+      if (!expanded) {
+        setOpen(true);
+      } else {
+        window.location.href = listingUrl(listing);
+      }
+    });
+
+    row.appendChild(toggle);
+    row.appendChild(panel);
+    return row;
+  }
+
+  function groupByCategory(listings) {
+    var groups = [];
+    var byName = {};
+    listings.forEach(function (listing) {
+      var key = listing.category || 'Other';
+      if (!byName[key]) {
+        byName[key] = { name: key, listings: [] };
+        groups.push(byName[key]);
+      }
+      byName[key].listings.push(listing);
+    });
+    groups.sort(function (a, b) { return a.name.localeCompare(b.name); });
+    return groups;
+  }
+
+  function drawList(shown, container) {
+    container.className = 'business-grid business-grid--list';
+    groupByCategory(shown).forEach(function (group) {
+      var section = element('section', 'dir-group');
+      var heading = element('h2', 'dir-group__title', group.name);
+      heading.appendChild(element('span', 'dir-group__count',
+        badgeCount(group.listings.length, 'listing', 'listings')));
+      section.appendChild(heading);
+      group.listings.forEach(function (listing) {
+        section.appendChild(buildRow(listing));
+      });
+      container.appendChild(section);
+    });
+  }
+
+  function drawGrid(shown, container) {
+    container.className = 'business-grid';
+    shown.forEach(function (listing) {
+      container.appendChild(buildCard(listing));
+    });
+  }
+
+  function drawView() {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-view]'), function (button) {
+      var active = button.getAttribute('data-view') === state.view;
+      button.setAttribute('aria-pressed', active ? 'true' : 'false');
+      button.classList.toggle('is-active', active);
+    });
+  }
+
   function draw() {
     var grid = $('#business-grid');
     var count = $('#lookup-count');
@@ -203,9 +472,12 @@
     var shown = all.filter(matches);
 
     grid.innerHTML = '';
-    shown.forEach(function (listing) {
-      grid.appendChild(buildCard(listing));
-    });
+    drawView();
+    if (state.view === 'preview') {
+      drawGrid(shown, grid);
+    } else {
+      drawList(shown, grid);
+    }
 
     if (count) {
       if (!all.length) {
@@ -273,6 +545,7 @@
     if (state.events) { features.push('events'); }
     if (state.media) { features.push('media'); }
     if (features.length) { params.set('feature', features.join(',')); }
+    params.set('view', state.view);
 
     var query = params.toString();
     try {
@@ -292,6 +565,27 @@
     state.offers = features.indexOf('offers') !== -1;
     state.events = features.indexOf('events') !== -1;
     state.media = features.indexOf('media') !== -1;
+
+    var view = params.get('view');
+    if (view === 'list' || view === 'preview') {
+      state.view = view;
+      return;
+    }
+
+    try {
+      var stored = window.localStorage.getItem(STORAGE_KEY);
+      if (stored === 'list' || stored === 'preview') { state.view = stored; }
+    } catch (error) {
+      /* private mode or file:// can block storage; the list view is the default. */
+    }
+  }
+
+  function rememberView() {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, state.view);
+    } catch (error) {
+      /* storage is optional. */
+    }
   }
 
   function syncInputs() {
@@ -319,6 +613,19 @@
     syncInputs();
     drawCategories();
     draw();
+    updateUrl();
+
+    Array.prototype.forEach.call(document.querySelectorAll('[data-view]'), function (button) {
+      button.addEventListener('click', function () {
+        var view = button.getAttribute('data-view');
+        if (view !== 'list' && view !== 'preview') { return; }
+        if (state.view === view) { return; }
+        state.view = view;
+        rememberView();
+        draw();
+        updateUrl();
+      });
+    });
 
     var form = $('#lookup-form');
     if (form) {

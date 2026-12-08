@@ -75,6 +75,11 @@
 
       <div class="lookup__status">
         <p class="lookup__count" id="lookup-count" aria-live="polite">Loading businesses&hellip;</p>
+        <div class="lookup__view" role="group" aria-label="Directory view">
+          <span class="lookup__view-label">View</span>
+          <button type="button" class="view-toggle is-active" id="view-list" data-view="list" aria-pressed="true">List</button>
+          <button type="button" class="view-toggle" id="view-preview" data-view="preview" aria-pressed="false">Preview mode</button>
+        </div>
         <a class="lookup__reset" href="listings.html" id="lookup-reset">Clear filters</a>
       </div>
 
