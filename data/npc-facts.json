@@ -380,7 +380,7 @@
         {
             "id": "offers",
             "question": "Are there any deals or promotions?",
-            "answer": "The offers issue collects the current local promotions, and business listings carry their own offers. Offers are fulfilled by each business; The Red does not process payments or hold reservations. Check the listing before you count on a deal.",
+            "answer": "The only promotions right now are our own: Ko-fi tips and donations, RRG TV memberships, the app, and the promo packages for local businesses. No client offers are running yet. When one is, the offer will name the business and link to its listing.",
             "category": "Publications",
             "keywords": [
                 "offers",

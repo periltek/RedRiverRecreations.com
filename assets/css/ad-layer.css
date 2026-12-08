@@ -1,0 +1,895 @@
+/* The Red - promotion layer. Paired with assets/js/ad-layer.js. */
+
+.red-ad-slot {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2147481500;
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 14px 14px;
+  pointer-events: none;
+}
+
+.red-ad-slot[hidden] {
+  display: none;
+}
+
+.red-ad {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: min(860px, 100%);
+  padding: 12px 46px 12px 16px;
+  background: #1c1817;
+  border: 1px solid #3a2f2c;
+  border-top: 2px solid #e16060;
+  border-radius: 10px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.46);
+  color: #f4ede4;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  pointer-events: auto;
+  transition: width 0.35s ease, transform 0.35s ease, opacity 0.5s ease, padding 0.35s ease;
+}
+
+.red-ad.is-fading {
+  opacity: 0;
+}
+
+.red-ad.is-dragging {
+  transition: none;
+  transform: translateX(var(--red-ad-drag, 0px));
+}
+
+.red-ad__link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1 1 auto;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+a.red-ad__link:hover .red-ad__title {
+  color: #ffb3b3;
+}
+
+.red-ad__icon {
+  flex: 0 0 auto;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #241d1b;
+}
+
+.red-ad__icon--monogram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #f0a0a0;
+  font-family: Bevan, Arvo, Georgia, serif;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  border: 1px solid #4a3532;
+}
+
+.red-ad__body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.red-ad__title {
+  color: #ffffff;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.red-ad__line {
+  color: #c9bdb2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.red-ad__kicker {
+  color: #8f8478;
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.red-ad__cta {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border: 1px solid #e16060;
+  border-radius: 6px;
+  color: #ffb3b3;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.red-ad__cta-arrow {
+  font-size: 0.9em;
+}
+
+.red-ad__close {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+  color: #8f8478;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.red-ad__close:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* The grab handle only exists while the promo is stowed, as a drag affordance. */
+.red-ad__grab {
+  display: none;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -22px;
+  width: 22px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  cursor: grab;
+  touch-action: none;
+}
+
+.red-ad__grab::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 7px;
+  width: 4px;
+  height: 26px;
+  margin-top: -13px;
+  border-left: 1px dotted #6b5a55;
+  border-right: 1px dotted #6b5a55;
+}
+
+.red-ad[data-state="stowed"] {
+  width: 58px;
+  padding: 10px;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.red-ad[data-state="stowed"] .red-ad__body,
+.red-ad[data-state="stowed"] .red-ad__cta,
+.red-ad[data-state="stowed"] .red-ad__close {
+  display: none;
+}
+
+.red-ad[data-state="stowed"] .red-ad__link {
+  flex: 0 0 auto;
+}
+
+.red-ad[data-state="stowed"] .red-ad__icon {
+  width: 38px;
+  height: 38px;
+}
+
+.red-ad[data-state="stowed"] .red-ad__grab {
+  display: block;
+}
+
+body.red-ad-banner-on {
+  padding-bottom: calc(var(--red-ad-bottom-lift, 0px) + 96px);
+}
+
+/* ---- Premier: the fixed bar above the testing notice --------------------- */
+
+.red-ad-premier {
+  position: fixed;
+  right: 0;
+  bottom: var(--red-ad-test-h, 0px);
+  left: 0;
+  z-index: 2147481900;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(180deg, #2a1a18 0%, #1b1413 100%);
+  border-top: 2px solid #e16060;
+  border-bottom: 1px solid #3a2f2c;
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.42);
+  color: #f4ede4;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  transition: background 0.3s ease;
+}
+
+.red-ad-premier__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: min(1100px, 100%);
+  min-width: 0;
+  padding: 20px 20px;
+  color: inherit;
+  text-decoration: none;
+  transition: padding 0.45s ease, gap 0.45s ease;
+}
+
+a.red-ad-premier__link:hover .red-ad-premier__title {
+  color: #ffb3b3;
+}
+
+.red-ad-premier__tag {
+  flex: 0 0 auto;
+  padding: 4px 9px;
+  background: #e16060;
+  border-radius: 4px;
+  color: #1b1210;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition: padding 0.45s ease, font-size 0.45s ease;
+}
+
+.red-ad-premier__icon {
+  flex: 0 0 auto;
+  width: 54px;
+  height: 54px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #241d1b;
+  transition: width 0.45s ease, height 0.45s ease;
+}
+
+.red-ad-premier__icon--monogram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #4a3532;
+  color: #f0a0a0;
+  font-family: Bevan, Arvo, Georgia, serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+}
+
+.red-ad-premier__body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.red-ad-premier__kicker {
+  max-height: 1.6em;
+  overflow: hidden;
+  color: #e16060;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: max-height 0.45s ease, opacity 0.3s ease, margin 0.45s ease;
+}
+
+.red-ad-premier__title {
+  color: #ffffff;
+  font-family: Bevan, Arvo, Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: normal;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: font-size 0.45s ease, font-family 0.45s ease;
+}
+
+.red-ad-premier__line {
+  max-height: 1.7em;
+  overflow: hidden;
+  color: #c9bdb2;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  transition: max-height 0.45s ease, opacity 0.3s ease, margin 0.45s ease;
+}
+
+.red-ad-premier__cta {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  background: #e16060;
+  border: 1px solid #f17070;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: background 0.2s ease, padding 0.45s ease, border-color 0.2s ease;
+}
+
+a.red-ad-premier__link:hover .red-ad-premier__cta {
+  background: #f17070;
+}
+
+.red-ad-premier__cta-arrow {
+  font-size: 0.95em;
+}
+
+/* Settled: the enlarged banner becomes a compact bar in the stack and stays put. */
+.red-ad-premier[data-state="stacked"] .red-ad-premier__link {
+  gap: 10px;
+  padding: 6px 16px;
+}
+
+.red-ad-premier[data-state="stacked"] .red-ad-premier__tag {
+  padding: 3px 7px;
+  font-size: 0.62rem;
+}
+
+.red-ad-premier[data-state="stacked"] .red-ad-premier__icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+}
+
+.red-ad-premier[data-state="stacked"] .red-ad-premier__icon--monogram {
+  font-size: 0.62rem;
+}
+
+.red-ad-premier[data-state="stacked"] .red-ad-premier__title {
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.red-ad-premier[data-state="stacked"] .red-ad-premier__kicker,
+.red-ad-premier[data-state="stacked"] .red-ad-premier__line {
+  max-height: 0;
+  margin: 0;
+  opacity: 0;
+}
+
+.red-ad-premier[data-state="stacked"] .red-ad-premier__cta {
+  padding: 4px 8px;
+  background: transparent;
+  border-color: #5a4a45;
+  color: #ffb3b3;
+  font-size: 0.72rem;
+}
+
+.red-ad-premier[data-state="stacked"] .red-ad-premier__cta:hover {
+  background: transparent;
+  border-color: #e16060;
+}
+
+body.red-ad-premier-on {
+  padding-bottom: calc(var(--red-ad-bottom-lift, 0px) + 28px);
+}
+
+/* A Basic banner sits above the stack too, so the footer needs room for both. */
+body.red-ad-premier-on.red-ad-banner-on {
+  padding-bottom: calc(var(--red-ad-bottom-lift, 0px) + 96px);
+}
+
+/* ---- Basic: the icon rail ------------------------------------------------- */
+
+.red-ad-rail {
+  position: fixed;
+  right: 18px;
+  bottom: calc(var(--red-ad-bottom-lift, 0px) + 118px);
+  z-index: 2147481400;
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.red-ad-rail__item {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  background: #1c1817;
+  border: 1px solid #3a2f2c;
+  border-radius: 10px;
+  color: #f0a0a0;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.red-ad-rail__item:hover {
+  transform: translateY(-2px);
+  border-color: #e16060;
+}
+
+.red-ad-rail__icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.red-ad-rail__icon--monogram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Bevan, Arvo, Georgia, serif;
+  font-size: 0.85rem;
+}
+
+@media (min-width: 1100px) {
+  .red-ad-rail {
+    display: flex;
+  }
+}
+
+/* ---- Flash: the notice strip --------------------------------------------- */
+
+.red-ad-flash {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: #241a19;
+  border-bottom: 1px solid #5a2f2c;
+  color: #f4ede4;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.red-ad-flash__tag {
+  flex: 0 0 auto;
+  padding: 3px 8px;
+  background: #e16060;
+  border-radius: 4px;
+  color: #1b1210;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.red-ad-flash__body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.red-ad-flash__title {
+  color: #ffffff;
+}
+
+.red-ad-flash__line {
+  color: #d6c9bd;
+}
+
+.red-ad-flash__cta {
+  color: #ffb3b3;
+  font-size: 0.88rem;
+}
+
+.red-ad-flash__close {
+  flex: 0 0 auto;
+  width: 26px;
+  height: 26px;
+  margin-left: auto;
+  padding: 0;
+  background: transparent;
+  border: 1px solid #5a4a45;
+  border-radius: 50%;
+  color: #b9ada2;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.red-ad-flash__close:hover {
+  color: #ffffff;
+  border-color: #e16060;
+}
+
+/* ---- Premier: the landing modal ------------------------------------------ */
+
+.red-ad-locked,
+.red-ad-locked body {
+  overflow: hidden;
+}
+
+.red-ad-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2147482500;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 6vh 20px 24px;
+  overflow-y: auto;
+  background: rgba(10, 9, 9, 0.82);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+
+.red-ad-modal__card {
+  position: relative;
+  width: min(560px, 100%);
+  padding: 26px 26px 22px;
+  background: #1e1c1b;
+  border: 1px solid #3a2f2c;
+  border-top: 4px solid #e16060;
+  border-radius: 10px;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.6);
+  color: #d8cec4;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.red-ad-modal__kicker {
+  margin: 0 0 10px;
+  color: #e16060;
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.red-ad-modal__title {
+  margin: 0 0 12px;
+  padding: 0;
+  color: #ffffff;
+  font-family: Bevan, Arvo, Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: normal;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.red-ad-modal__line {
+  margin: 0 0 16px;
+}
+
+.red-ad-modal__gallery,
+.red-ad-premium__gallery,
+.red-ad-spotlight__gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+  margin: 0 0 16px;
+}
+
+.red-ad-modal__gallery img,
+.red-ad-premium__gallery img,
+.red-ad-spotlight__gallery img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #3a2f2c;
+}
+
+.red-ad-modal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.red-ad-modal__cta {
+  display: inline-block;
+  padding: 11px 18px;
+  background: #e16060;
+  border: 1px solid #f17070;
+  border-radius: 4px;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+
+.red-ad-modal__cta:hover {
+  background: #f17070;
+}
+
+.red-ad-modal__close {
+  padding: 10px 4px;
+  background: transparent;
+  border: 0;
+  color: #b9ada2;
+  font-size: 0.92rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.red-ad-modal__close:hover {
+  color: #ffffff;
+}
+
+/* ---- Embeds --------------------------------------------------------------- */
+
+.red-ad-embed {
+  display: block;
+  width: 100%;
+  min-height: 220px;
+  margin: 0 0 16px;
+  border: 1px solid #3a2f2c;
+  border-radius: 8px;
+  background: #14100f;
+}
+
+.red-ad-spotlight .red-ad-embed {
+  min-height: 240px;
+}
+
+/* ---- Premier: the directory spotlight ------------------------------------ */
+
+.red-ad-spotlight {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0 0 28px;
+  padding: 18px;
+  background: linear-gradient(180deg, #221b19 0%, #1b1716 100%);
+  border: 1px solid #4a3532;
+  border-left: 4px solid #e16060;
+  border-radius: 12px;
+}
+
+.red-ad-spotlight__card {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  padding: 16px;
+  background: #1e1a19;
+  border: 1px solid #3a2f2c;
+  border-radius: 10px;
+}
+
+.red-ad-spotlight__badge {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #e16060;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.red-ad-spotlight__photo {
+  margin: 0;
+}
+
+.red-ad-spotlight__photo img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #3a2f2c;
+}
+
+.red-ad-spotlight__title {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-family: Bevan, Arvo, Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: normal;
+  line-height: 1.25;
+}
+
+.red-ad-spotlight__line {
+  margin: 0 0 10px;
+  color: #c9bdb2;
+}
+
+.red-ad-spotlight__facts {
+  margin: 0 0 14px;
+  color: #8f8478;
+  font-size: 0.85rem;
+}
+
+.red-ad-spotlight__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.red-ad-spotlight__link {
+  color: #ffb3b3;
+  font-size: 0.88rem;
+}
+
+.red-ad-spotlight__kicker {
+  grid-column: 1 / -1;
+  margin: 4px 0 0;
+  color: #7d7166;
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* ---- Premium: the block inside a listing --------------------------------- */
+
+.red-ad-premium {
+  margin: 0 0 28px;
+  padding: 20px 22px;
+  background: #221b19;
+  border: 1px solid #4a3532;
+  border-top: 3px solid #e16060;
+  border-radius: 10px;
+}
+
+.red-ad-premium__kicker {
+  margin: 0 0 8px;
+  color: #e16060;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.red-ad-premium__title {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-family: Bevan, Arvo, Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: normal;
+}
+
+.red-ad-premium__line {
+  margin: 0 0 14px;
+  color: #c9bdb2;
+}
+
+.red-ad-premium__cta {
+  display: inline-block;
+  margin-top: 4px;
+}
+
+/* ---- Small screens, motion and print ------------------------------------ */
+
+@media (max-width: 720px) {
+  .red-ad-slot {
+    padding: 0 8px 8px;
+  }
+
+  .red-ad {
+    width: 100%;
+    gap: 10px;
+    padding: 10px 38px 10px 12px;
+  }
+
+  .red-ad__icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .red-ad__line,
+  .red-ad__kicker {
+    display: none;
+  }
+
+  .red-ad__cta {
+    padding: 6px 9px;
+    font-size: 0.74rem;
+  }
+
+  .red-ad[data-state="stowed"] {
+    width: 52px;
+  }
+
+  .red-ad-premier__link {
+    gap: 10px;
+    padding: 14px 12px;
+  }
+
+  .red-ad-premier__icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .red-ad-premier__title {
+    font-size: 1.05rem;
+  }
+
+  .red-ad-premier__line,
+  .red-ad-premier[data-state="stacked"] .red-ad-premier__line {
+    display: none;
+  }
+
+  .red-ad-premier__cta {
+    padding: 8px 10px;
+    font-size: 0.7rem;
+  }
+
+  .red-ad-spotlight__card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .red-ad-spotlight__photo img {
+    height: 150px;
+  }
+
+  .red-ad-modal {
+    padding: 4vh 12px 18px;
+  }
+
+  .red-ad-modal__card {
+    padding: 20px 18px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .red-ad,
+  .red-ad-rail__item,
+  .red-ad-premier,
+  .red-ad-premier__link,
+  .red-ad-premier__tag,
+  .red-ad-premier__icon,
+  .red-ad-premier__kicker,
+  .red-ad-premier__title,
+  .red-ad-premier__line,
+  .red-ad-premier__cta {
+    transition: none;
+  }
+
+  .red-ad.is-fading {
+    opacity: 0;
+  }
+}
+
+@media print {
+  .red-ad-slot,
+  .red-ad-rail,
+  .red-ad-flash,
+  .red-ad-premier,
+  .red-ad-modal,
+  .red-ad-spotlight,
+  .red-ad-premium {
+    display: none !important;
+  }
+}
+
+/* A Flash notice that carries audio hands playback to the radio, on a tap. */
+.red-ad-flash__play {
+  flex: 0 0 auto;
+  padding: 6px 11px;
+  background: transparent;
+  border: 1px solid #e16060;
+  border-radius: 6px;
+  color: #ffb3b3;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.red-ad-flash__play:hover {
+  color: #ffffff;
+  border-color: #ff8a7a;
+}

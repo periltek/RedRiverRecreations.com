@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "updatedUtc": "2026-12-08T00:15:17.2873976Z",
+    "updatedUtc": "2026-12-08T07:28:46.0526233Z",
     "site": {
         "title": "The Red - Regional Platform",
         "eyebrow": "serving the Red River Gorge & Natural Bridge",
@@ -144,11 +144,11 @@
         }
     ],
     "offer": {
-        "eyebrow": "Coming Soon",
-        "title": "Discounts, Deals, & Promos",
-        "summary": "Local promotion packages are currently being planned.",
-        "buttonLabel": "Check Listings",
-        "publicationId": "promo.trailhead-offers"
+        "eyebrow": "Promos, in-house only",
+        "title": "Promos & support",
+        "summary": "Ko-fi tips, RRG TV memberships, the app and the local promo packages. No third-party ad network, and no client offers running yet.",
+        "buttonLabel": "See the packages",
+        "publicationId": "promo.packages"
     },
     "publications": {
         "intro": "Stay up to date. Know what's happening around the RRG.",
@@ -160,5 +160,14 @@
         "intro": "We offer several features to make your trip easier to plan, and to increase local awareness.",
         "note": "Details come from each business. Hours and offers can change, so a quick call before you drive out is always worth it - the directory is still under construction and will feature regular updates as needed.",
         "searchPlaceholder": "Pizza, firewood, rentals, open late..."
+    },
+    "radio": {
+        "enabled": true,
+        "streamUrl": "https://github.com/periltek/RedRiverRecreatons.com/raw/refs/heads/main/RedRadioStream.ogg",
+        "cacheToken": "20261208072846",
+        "title": "The Red Radio",
+        "subtitle": "Red River Gorge",
+        "artwork": "assets/img/radio/plate.svg",
+        "volumePercent": 80
     }
 }

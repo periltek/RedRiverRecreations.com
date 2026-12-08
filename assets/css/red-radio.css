@@ -1,0 +1,341 @@
+/* The Red Radio - tuner widget. Paired with assets/js/red-radio.js. */
+
+.red-radio {
+  position: fixed;
+  right: 18px;
+  bottom: calc(var(--red-ad-bottom-lift, 0px) + 16px);
+  z-index: 2147481600;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  color: #f4ede4;
+}
+
+/* A Basic banner owns the bottom-right corner while it is out. */
+body.red-ad-banner-on .red-radio {
+  bottom: calc(var(--red-ad-bottom-lift, 0px) + 104px);
+}
+
+/* Clear of the icon rail, which sits at right: 18px above the banner. */
+@media (min-width: 1100px) {
+  .red-radio {
+    right: 78px;
+  }
+}
+
+.red-radio__audio {
+  display: none;
+}
+
+/* ---- Collapsed: the rectangular set --------------------------------------- */
+
+.red-radio__toggle {
+  position: relative;
+  display: block;
+  width: 88px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid #5a3a34;
+  border-radius: 9px;
+  background: linear-gradient(168deg, #3b2723, #1a1211 72%);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  color: #f0a0a0;
+  cursor: grab;
+  touch-action: none;
+}
+
+/* Speaker grille over the left of the cabinet. */
+.red-radio__mark {
+  position: absolute;
+  left: 7px;
+  top: 7px;
+  right: 30px;
+  bottom: 7px;
+  border-radius: 4px;
+  background: repeating-linear-gradient(180deg, #2a1e1b 0 2px, #14100f 2px 5px);
+  box-shadow: inset 0 0 0 1px #3a2a26, inset 0 2px 5px rgba(0, 0, 0, 0.55);
+}
+
+/* Tuning dial on the right of the cabinet. */
+.red-radio__tuning {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  width: 15px;
+  height: 15px;
+  margin-top: -7.5px;
+  border-radius: 50%;
+  border: 1px solid #6b3a33;
+  background: radial-gradient(circle at 50% 38%, #2a1a17, #140e0d);
+}
+
+.red-radio__tuning::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  width: 1px;
+  height: 5px;
+  background: #e16060;
+  transform-origin: 50% 100%;
+  transform: translateX(-50%) rotate(-28deg);
+}
+
+.red-radio[data-playing="true"] .red-radio__tuning::after {
+  animation: red-radio-sway 3.4s ease-in-out infinite;
+}
+
+@keyframes red-radio-sway {
+  0%, 100% { transform: translateX(-50%) rotate(-18deg); }
+  50% { transform: translateX(-50%) rotate(22deg); }
+}
+
+.red-radio__signal {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid #1a1211;
+  background: #57443f;
+}
+
+.red-radio[data-signal="live"] .red-radio__signal {
+  background: #7fc47f;
+  box-shadow: 0 0 0 4px rgba(127, 196, 127, 0.16);
+}
+
+.red-radio[data-signal="error"] .red-radio__signal {
+  background: #e16060;
+}
+
+/* ---- Expanded: the tuner face -------------------------------------------- */
+
+.red-radio__body {
+  position: absolute;
+  right: 0;
+  bottom: 62px;
+  width: min(306px, calc(100vw - 36px));
+  padding: 12px;
+  border: 1px solid #4a322c;
+  border-radius: 18px;
+  background: linear-gradient(170deg, #241a18, #150f0e 82%);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.red-radio__body[hidden] {
+  display: none;
+}
+
+/* Placement follows wherever the cabinet has been dragged. */
+.red-radio[data-drop="below"] .red-radio__body {
+  top: 62px;
+  bottom: auto;
+}
+
+.red-radio[data-align="left"] .red-radio__body {
+  right: auto;
+  left: 0;
+}
+
+/* The plate is the handle for the open tuner. */
+.red-radio__plate {
+  cursor: grab;
+  touch-action: none;
+}
+
+.red-radio-dragging,
+.red-radio-dragging body {
+  user-select: none;
+}
+
+.red-radio-dragging .red-radio__toggle,
+.red-radio-dragging .red-radio__plate {
+  cursor: grabbing;
+}
+
+.red-radio__plate {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border: 1px solid #4a322c;
+  border-radius: 10px;
+  background-color: #1d1412;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.red-radio__plate::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(21, 15, 14, 0.94), rgba(21, 15, 14, 0.58));
+}
+
+.red-radio__plate-title {
+  position: relative;
+  font-family: Bevan, Arvo, Georgia, serif;
+  font-size: 0.84rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.red-radio__plate-place {
+  position: relative;
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #b9a79a;
+}
+
+.red-radio__body[data-mode="notice"] .red-radio__plate-place {
+  color: #f0a0a0;
+}
+
+.red-radio__face {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.red-radio__grille {
+  height: 34px;
+  border: 1px solid #3a2a26;
+  border-radius: 8px;
+  background: repeating-linear-gradient(90deg, #2a1e1b 0 3px, #1a1211 3px 7px);
+  box-shadow: inset 0 1px 6px rgba(0, 0, 0, 0.55);
+}
+
+.red-radio__dial {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.red-radio__tuner {
+  flex: 1 1 auto;
+  height: 22px;
+  margin: 0;
+  background: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.red-radio__tuner::-webkit-slider-runnable-track {
+  height: 10px;
+  border: 1px solid #6b2a24;
+  border-radius: 5px;
+  background: linear-gradient(180deg, #3a1512, #24100e);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.red-radio__tuner::-webkit-slider-thumb {
+  width: 14px;
+  height: 24px;
+  margin-top: -8px;
+  border: 1px solid #7a2a20;
+  border-radius: 4px;
+  background: linear-gradient(#ff8a7a, #d8452f);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.red-radio__tuner::-moz-range-track {
+  height: 10px;
+  border: 1px solid #6b2a24;
+  border-radius: 5px;
+  background: linear-gradient(180deg, #3a1512, #24100e);
+}
+
+.red-radio__tuner::-moz-range-thumb {
+  width: 14px;
+  height: 24px;
+  border: 1px solid #7a2a20;
+  border-radius: 4px;
+  background: linear-gradient(#ff8a7a, #d8452f);
+}
+
+.red-radio__tuner:disabled {
+  opacity: 0.45;
+}
+
+.red-radio__elapsed {
+  min-width: 40px;
+  text-align: right;
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  color: #c9b6a9;
+}
+
+.red-radio__knobs {
+  display: flex;
+  gap: 8px;
+}
+
+.red-radio__knob {
+  flex: 1 1 0;
+  height: 34px;
+  border: 1px solid #4a322c;
+  border-radius: 9px;
+  background: linear-gradient(180deg, #2c1f1c, #1a1211);
+  color: #d9a49a;
+  font-size: 0.82rem;
+  line-height: 1;
+  cursor: pointer;
+  text-shadow: 0 1px 0 #000, 0 -1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.red-radio__knob:hover {
+  border-color: #e16060;
+  color: #ffd0c8;
+}
+
+.red-radio__knob:active {
+  transform: translateY(1px);
+}
+
+.red-radio__knob:focus-visible,
+.red-radio__toggle:focus-visible,
+.red-radio__tuner:focus-visible {
+  outline: 2px solid #e16060;
+  outline-offset: 2px;
+}
+
+.red-radio__status {
+  margin: 0;
+  min-height: 1em;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: #a8968a;
+}
+
+.red-radio__bubble {
+  position: absolute;
+  right: 96px;
+  bottom: 4px;
+  max-width: min(220px, calc(100vw - 130px));
+  margin: 0;
+  padding: 8px 11px;
+  border: 1px solid #5a3a34;
+  border-radius: 10px;
+  background: #2a1a18;
+  color: #f4ede4;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+}
+
+.red-radio__bubble[hidden] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .red-radio *,
+  .red-radio__tuning::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

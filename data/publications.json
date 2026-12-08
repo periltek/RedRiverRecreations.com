@@ -1,22 +1,22 @@
 {
     "schemaVersion": 1,
-    "generatedUtc": "2026-12-08T00:15:34.6879872Z",
-    "manifestVersion": "2026.12.08.001459",
+    "generatedUtc": "2026-12-08T07:28:44.9801863Z",
+    "manifestVersion": "2026.12.08.072844",
     "appVersion": "1.0.0",
     "source": "ContentRoot/manifest.json",
     "packages": [
         {
             "id": "newsletter.december.at.the.gorge",
-            "version": 4,
+            "version": 9,
             "type": "html-publication",
             "title": "December at the Gorge",
             "summary": "Short days, quiet trails, and the best light of the year on the sandstone.",
             "layout": "feature",
             "label": "Newsletter",
             "entryPoint": "index.html",
-            "sizeBytes": 1819318,
-            "sha256": "99be404faff076b5fc7723b3af64085c30174b534ca1709cff47f05ad82820f0",
-            "updatedUtc": "2026-12-07T22:15:00.0000000Z",
+            "sizeBytes": 1818191,
+            "sha256": "b850267f56b4657317aaf262405bda97f4cc1033afb0335866abf613c600198c",
+            "updatedUtc": "2026-12-08T06:59:29.4060033Z",
             "webPath": "publications/newsletter.december.at.the.gorge/index.html"
         },
         {
@@ -62,18 +62,18 @@
             "webPath": "publications/events.december-calendar/index.html"
         },
         {
-            "id": "promo.trailhead-offers",
+            "id": "promo.packages",
             "version": 1,
             "type": "html-publication",
-            "title": "Trailhead Offers",
-            "summary": "Midweek cabins, hot slices, and gear you can rent instead of buying.",
+            "title": "Promo Packages",
+            "summary": "The four placements The Red sells directly, and what each one includes.",
             "layout": "promo",
-            "label": "Offers",
+            "label": "Promos",
             "entryPoint": "index.html",
-            "sizeBytes": 5952,
-            "sha256": "714e81a1130f8ad98afe04e29b1f2101da12c95360993caba67f2006bb8caaba",
-            "updatedUtc": "2026-12-05T14:59:32.3869529Z",
-            "webPath": "publications/promo.trailhead-offers/index.html"
+            "sizeBytes": 6341,
+            "sha256": "2c84747a24c188ed8a2bee8de219eb35a4c98457b8049d21f1b58242fe281b2e",
+            "updatedUtc": "2026-12-08T05:15:00.0000000Z",
+            "webPath": "publications/promo.packages/index.html"
         }
     ]
 }
