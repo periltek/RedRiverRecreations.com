@@ -11,7 +11,7 @@
 	"use strict";
 
 	var STORAGE_KEY = "red.publicTestNotice";
-	var NOTICE_VERSION = 1;
+	var NOTICE_VERSION = 2;
 
 	var COPY = {
 		eyebrow: "Public testing mode",
@@ -23,9 +23,13 @@
 		],
 		advice: "Please confirm anything important directly with the business or the relevant agency before you rely on it.",
 		thanks: "Patience for updates and final construction completes is greatly appreciated.",
-		ack: "I understand this is a public test and that the information here may be incorrect.",
-		agree: "I understand and agree",
-		privacy: "Privacy & security policy",
+		policiesLead: "By reading or using The Red, you agree to the",
+		policiesJoin: "and the",
+		policiesTail: ". Both are short and both are written to be read once: they cover what you can expect from us, what we ask of you, and how little we collect.",
+		ack: "I understand this is a public test, that information here may be incorrect, and I accept the Terms of Use and the Privacy Policy.",
+		agree: "I accept and continue",
+		terms: "Terms of Use",
+		privacy: "Privacy Policy",
 		banner: "Public testing mode — some information may be incomplete or inaccurate while construction finishes.",
 		review: "Read the notice"
 	};
@@ -66,6 +70,12 @@
 		return node;
 	}
 
+	function policyLink(href, text) {
+		var link = element("a", "red-test-policy-link", text);
+		link.href = href;
+		return link;
+	}
+
 	function buildGate() {
 		var gate = element("div", "red-test-gate");
 		gate.id = "red-test-gate";
@@ -91,6 +101,16 @@
 		card.appendChild(element("p", "red-test-advice", COPY.advice));
 		card.appendChild(element("p", "red-test-thanks", COPY.thanks));
 
+		// The policies are conjoined to the notice itself, so a visitor cannot read the testing
+		// state without also meeting the terms they are agreeing to.
+		var policyNote = element("p", "red-test-policies");
+		policyNote.appendChild(document.createTextNode(COPY.policiesLead + " "));
+		policyNote.appendChild(policyLink("terms.html", COPY.terms));
+		policyNote.appendChild(document.createTextNode(" " + COPY.policiesJoin + " "));
+		policyNote.appendChild(policyLink("privacy.html", COPY.privacy));
+		policyNote.appendChild(document.createTextNode(COPY.policiesTail));
+		card.appendChild(policyNote);
+
 		var ack = element("label", "red-test-ack");
 		var check = document.createElement("input");
 		check.type = "checkbox";
@@ -105,9 +125,8 @@
 		agree.disabled = true;
 		actions.appendChild(agree);
 
-		var privacy = element("a", "red-test-privacy", COPY.privacy);
-		privacy.href = "privacy.html";
-		actions.appendChild(privacy);
+		actions.appendChild(policyLink("terms.html", COPY.terms));
+		actions.appendChild(policyLink("privacy.html", COPY.privacy));
 		card.appendChild(actions);
 
 		gate.appendChild(card);
@@ -184,7 +203,11 @@
 	}
 
 	function start() {
-		if (readState() === NOTICE_VERSION) {
+		// A policy page is where the terms are actually read, so the gate never covers it.
+		// The standing banner still marks the page as part of the public test.
+		var policyPage = document.body && document.body.getAttribute("data-policy");
+
+		if (policyPage || readState() === NOTICE_VERSION) {
 			showBanner();
 			return;
 		}

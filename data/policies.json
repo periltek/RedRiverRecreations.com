@@ -1,0 +1,297 @@
+{
+    "schemaVersion": 1,
+    "version": "2026.12.08",
+    "effective": "December 8, 2026",
+    "updated": "2026-12-08",
+    "publisher": "Red River Recreations",
+    "contact": "AppSupport@RedRiverRecreations.com",
+    "notice": "The Red is in public testing. Pages, features, hours, offers and app builds can change, break or be taken down while construction finishes. Confirm anything important with the business or agency it came from before you rely on it.",
+    "terms": {
+        "eyebrow": "The rules of the road",
+        "title": "Terms of Use",
+        "summary": "What you can expect from The Red, and what we ask of you while the platform is in public testing.",
+        "intro": "The Red is an independent field guide to the Red River Gorge and Natural Bridge regions of eastern Kentucky, published by Red River Recreations. These terms cover the website, the mobile app, and everything we publish through them. Read them once, and you will know where you stand.",
+        "sections": [
+            {
+                "id": "acceptance",
+                "title": "1. Accepting these terms",
+                "body": [
+                    "Using The Red means you agree to these terms and to the Privacy Policy. If you do not agree, please do not use the site or the app.",
+                    "The public testing notice asks you to confirm this before you continue. That confirmation is stored on your own device, not in an account."
+                ]
+            },
+            {
+                "id": "what-the-red-is",
+                "title": "2. What The Red is",
+                "body": [
+                    "The Red is an independent editorial project. It is not affiliated with the United States Forest Service, the National Park Service, Kentucky State Parks, or any other agency or business we write about.",
+                    "We write about places, publish a local business directory, and build the app that carries both. A listing, a phone number, or an offer is information, not an endorsement, and it is not an official notice.",
+                    "Trail conditions, closures, permits, hunting seasons and fire rules come from the agencies that manage the land. Follow their signs and their guidance first. The Red is not a substitute for them, and it is not a safety service."
+                ]
+            },
+            {
+                "id": "public-testing",
+                "title": "3. Public testing",
+                "body": [
+                    "The site and the app are open for public testing. That means pages, features and data may be missing, out of date, or wrong, and the service may be slow or offline while we work.",
+                    "An issue that looks finished can change the next day. A build can be pulled and replaced. We do not promise that anything on The Red is complete or current."
+                ],
+                "bullets": [
+                    "Test the app on your own device and your own connection before you rely on it in the field.",
+                    "Download what you need before you lose service; offline content only exists after it is saved.",
+                    "Report a problem to AppSupport@RedRiverRecreations.com so we can fix it."
+                ]
+            },
+            {
+                "id": "using-the-red",
+                "title": "4. Using the site and the app",
+                "body": [
+                    "You are welcome to read, search, print a page for a trip, and share links with other people.",
+                    "You may not use The Red in a way that breaks the law, interferes with the service, or harms another person. In plain terms, do not:"
+                ],
+                "bullets": [
+                    "Attempt to break, overload, probe or gain unauthorized access to the site, the app, or the systems behind them.",
+                    "Scrape or bulk-copy the directory, publications or offers for another product or database.",
+                    "Copy our writing, photography, map art or design and present it as your own.",
+                    "Publish false information about a business, or use the directory to harass or defraud anyone.",
+                    "Use The Red to send spam, malware, or automated requests that a person did not ask for."
+                ]
+            },
+            {
+                "id": "directory-and-listings",
+                "title": "5. The directory, listings and offers",
+                "body": [
+                    "Businesses supply their own details: hours, contact information, directions, events and offers. We format and publish them, but we do not run the businesses and we cannot guarantee that a detail is correct on the day you visit.",
+                    "Hours change with the season, the weather and staffing. An offer can end without notice. Call the business before you drive out, especially for a long trip or a special occasion.",
+                    "If you own a business and something on your listing is wrong, write to AppSupport@RedRiverRecreations.com with the correction. We will fix it as soon as we can."
+                ]
+            },
+            {
+                "id": "tips-promos-and-payments",
+                "title": "6. Tips, memberships and promo packages",
+                "body": [
+                    "The Red is funded by local promos, tips and donations. There is no third-party advertising network in the app.",
+                    "Ko-fi handles tips and donations, and RRG TV memberships run through YouTube. Those services process the payment and apply their own terms and refund rules. We never see your card details.",
+                    "Promo packages are sold directly for placements inside The Red. A placement never buys an opinion, a review, or a change to editorial coverage."
+                ]
+            },
+            {
+                "id": "content-you-send",
+                "title": "7. Content you send us",
+                "body": [
+                    "If you send a correction, a photo, a tip, or feedback, you confirm that you have the right to share it and that it is accurate to the best of your knowledge.",
+                    "You give us permission to use it to run and improve The Red, including publishing a corrected detail or a photo with credit. We will not sell it.",
+                    "Do not send confidential information, passwords, or anything you would not want published."
+                ]
+            },
+            {
+                "id": "intellectual-property",
+                "title": "8. Our work and yours",
+                "body": [
+                    "The writing, layout, illustration, code and branding of The Red belong to Red River Recreations unless we say otherwise. Business names, logos and photos belong to their owners and appear with permission.",
+                    "You may share a link and quote a short passage with credit. You may not republish an article, a listing set or a publication in full without written permission.",
+                    "The names The Red, The Red Mobile and RRG TV are ours. Do not use them in a way that suggests we endorse your product or run your event."
+                ]
+            },
+            {
+                "id": "third-party-links",
+                "title": "9. Links to other places",
+                "body": [
+                    "The Red links to Facebook, YouTube, Ko-fi, GitHub-hosted audio and business websites. Those places are not ours and have their own terms and privacy practices.",
+                    "We check a link when we add it, but a link can rot or lead somewhere new. Follow it at your own discretion."
+                ]
+            },
+            {
+                "id": "availability-and-changes",
+                "title": "10. Availability and changes",
+                "body": [
+                    "We may add, change, pause or remove a feature, a page, a listing or a publication at any time. The service is offered as it is, when it is available.",
+                    "We may also change these terms. The effective date at the top of this page always shows the current version, and a material change is noted in the public testing notice."
+                ]
+            },
+            {
+                "id": "disclaimers",
+                "title": "11. Disclaimers",
+                "body": [
+                    "The Red is provided as is and as available, without warranties of any kind, express or implied, including fitness for a particular purpose, accuracy, or quiet enjoyment.",
+                    "The outdoors carries real risk. Rock, water, weather, roads and wildlife do not care about a web page. Check official conditions, carry what you need, tell someone your plan, and turn around when you should.",
+                    "We do not warrant that the site or app will be uninterrupted, error-free, or free of harmful components."
+                ]
+            },
+            {
+                "id": "limitation-of-liability",
+                "title": "12. Limits on liability",
+                "body": [
+                    "To the fullest extent the law allows, Red River Recreations is not liable for indirect, incidental, special, consequential or punitive damages, or for lost profits, data or goodwill, arising from your use of The Red.",
+                    "Where liability cannot be excluded, our total liability for a claim relating to The Red is limited to the greater of the amount you paid us in the twelve months before the claim, or twenty-five US dollars.",
+                    "Some places do not allow certain limits, so part of this section may not apply to you. Nothing here limits a right that cannot legally be limited."
+                ]
+            },
+            {
+                "id": "governing-law",
+                "title": "13. Governing law",
+                "body": [
+                    "These terms are governed by the laws of the Commonwealth of Kentucky, United States, without regard to its conflict of law rules.",
+                    "Any dispute that cannot be settled by conversation will be handled in the state or federal courts serving Kentucky, and both sides agree to those courts."
+                ]
+            },
+            {
+                "id": "contact",
+                "title": "14. Contact",
+                "body": [
+                    "Questions about these terms, a correction, or a permission request go to AppSupport@RedRiverRecreations.com. Include the page or listing you are writing about and we can answer faster."
+                ]
+            }
+        ]
+    },
+    "privacy": {
+        "eyebrow": "What we collect, and what we do not",
+        "title": "Privacy Policy",
+        "summary": "The Red is built to work without an account. Here is exactly what stays on your device, what reaches our server, and what we never ask for.",
+        "intro": "This policy covers the website, the mobile app, and the messages you send us. It is written to be read once and understood, not skimmed and guessed at.",
+        "sections": [
+            {
+                "id": "short-version",
+                "title": "1. The short version",
+                "body": [
+                    "The Red has no accounts and no sign-in. We do not sell data, and there is no third-party advertising network in the app.",
+                    "Most of what The Red remembers stays on your own device: that you accepted the public testing notice, and small preferences like the radio volume or the theme.",
+                    "The main things we receive are ordinary web server logs and any email you choose to send us."
+                ]
+            },
+            {
+                "id": "what-we-collect",
+                "title": "2. What we collect",
+                "bullets": [
+                    "Whether you accepted the notice, and when, stored in your browser or on your phone.",
+                    "Preferences you set, such as radio volume, theme and any saved or downloaded content.",
+                    "Standard request information when a page is loaded: an IP address, browser or app version, the page requested, and the time.",
+                    "What you send us in an email or a feedback message, including your address and anything you attach.",
+                    "Aggregate counts, such as how many times a page was opened, when we use a hosting dashboard that reports them."
+                ],
+                "body": [
+                    "That is the whole list. If a future feature needs something new, this policy changes before the feature ships."
+                ]
+            },
+            {
+                "id": "what-we-do-not-collect",
+                "title": "3. What we never ask for",
+                "bullets": [
+                    "No account, password, or profile.",
+                    "No precise location, contacts, photos, microphone or camera access.",
+                    "No advertising identifiers and no cross-site tracking.",
+                    "No payment card details; Ko-fi and YouTube handle payments themselves.",
+                    "No purchase history or browsing history from other apps and sites."
+                ],
+                "body": [
+                    "The app may ask the operating system for a network connection, and for permission to save content for offline reading. Nothing else is requested."
+                ]
+            },
+            {
+                "id": "local-storage",
+                "title": "4. Storage on your device",
+                "body": [
+                    "The website uses your browser's local storage for two things: remembering that you accepted the public testing notice, and remembering small interface preferences. The app uses its own local storage for the same purpose, plus any issue, listing or publication you choose to download for offline use.",
+                    "Clearing your browser or app data removes this. The notice will ask again on your next visit, which is the safe result, and downloaded content will need to be saved again."
+                ]
+            },
+            {
+                "id": "cookies",
+                "title": "5. Cookies",
+                "body": [
+                    "The Red does not set advertising or analytics cookies of its own. Our hosting provider may set a short-lived security cookie to keep the service running and to filter abusive traffic.",
+                    "Embedded players, such as a YouTube link or a Ko-fi page, can set their own cookies once you follow them. Those are covered by their policies, not this one."
+                ]
+            },
+            {
+                "id": "third-party-services",
+                "title": "6. Services we rely on",
+                "body": [
+                    "A few outside services make The Red work. Each one has its own privacy policy, and each one only sees what its job requires."
+                ],
+                "bullets": [
+                    "Web hosting and content delivery, which serves the pages and keeps request logs.",
+                    "Ko-fi, which processes tips and donations.",
+                    "YouTube, which hosts RRG TV and its memberships.",
+                    "Facebook, where release notes are posted.",
+                    "GitHub, which hosts the radio audio file that the player streams."
+                ]
+            },
+            {
+                "id": "how-we-use-it",
+                "title": "7. How we use what we receive",
+                "bullets": [
+                    "To serve pages and content, and to keep the site and app working.",
+                    "To fix errors, broken links and slow pages.",
+                    "To answer your email, correction or feedback.",
+                    "To understand, in aggregate, which pages and issues are useful.",
+                    "To meet a legal obligation, or to protect the service and its readers from abuse."
+                ],
+                "body": [
+                    "We do not use what we receive to build a profile of you, and we do not combine it with data from other services."
+                ]
+            },
+            {
+                "id": "sharing",
+                "title": "8. Sharing",
+                "body": [
+                    "We do not sell personal information. We do not rent it or trade it.",
+                    "We share it only with the service providers listed above, only as far as needed to run The Red, and with a provider that agrees to protect it. We may also disclose information when the law requires it, or when it is necessary to stop fraud or abuse.",
+                    "If the project is ever transferred, the information we hold would move with it under this policy, and the new owner would be bound by it."
+                ]
+            },
+            {
+                "id": "retention",
+                "title": "9. How long we keep it",
+                "body": [
+                    "Server logs are kept for a short period for security and troubleshooting, then discarded or aggregated.",
+                    "Email and feedback are kept while the conversation and the fix are current, and then only as long as needed for records.",
+                    "Notice acceptance and preferences stay on your device until you clear them. We do not keep a copy."
+                ]
+            },
+            {
+                "id": "children",
+                "title": "10. Children",
+                "body": [
+                    "The Red is written for a general audience and is not directed at children under 13. We do not knowingly collect personal information from a child.",
+                    "If you believe a child has sent us information, write to AppSupport@RedRiverRecreations.com and we will remove it."
+                ]
+            },
+            {
+                "id": "security",
+                "title": "11. Security",
+                "body": [
+                    "We use the ordinary safeguards a small independent project can apply: encrypted connections, limited access, and providers that maintain their own security programs.",
+                    "No system is perfect, and no one can promise that a breach will never happen. Please do not send us sensitive information such as passwords, financial details or medical records."
+                ]
+            },
+            {
+                "id": "your-choices",
+                "title": "12. Your choices",
+                "bullets": [
+                    "Clear your browser storage or app data to remove the notice acceptance and your preferences.",
+                    "Ask us what email we hold about you, and ask us to correct or delete it.",
+                    "Unsubscribe from any email by replying with that request.",
+                    "Block cookies in your browser if you prefer; the site still reads, though preferences may not be remembered."
+                ],
+                "body": [
+                    "Kentucky residents and readers elsewhere can send a request to AppSupport@RedRiverRecreations.com. We may need to confirm the address before acting, and we will not charge for a reasonable request."
+                ]
+            },
+            {
+                "id": "changes",
+                "title": "13. Changes to this policy",
+                "body": [
+                    "If this policy changes, the effective date at the top of the page changes with it. If the change is significant, the public testing notice says so and asks you to review it again."
+                ]
+            },
+            {
+                "id": "contact",
+                "title": "14. Contact",
+                "body": [
+                    "Privacy questions and requests go to AppSupport@RedRiverRecreations.com. Tell us what you need and which page or app version you are using, and we will do our best to help."
+                ]
+            }
+        ]
+    }
+}

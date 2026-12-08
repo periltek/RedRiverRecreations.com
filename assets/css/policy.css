@@ -1,0 +1,347 @@
+/* The Red - policy pages (Terms of Use, Privacy Policy).
+   One document layout shared by both pages, built on the site's own tokens. */
+
+body.policy {
+  background:
+    radial-gradient(900px 480px at 12% -8%, var(--accent-soft), transparent 60%),
+    var(--bg);
+}
+
+.policy__bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  border-bottom: 1px solid var(--line);
+  background: rgba(18, 16, 15, 0.92);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.policy__bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 68px;
+}
+
+.policy__switch {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.policy__switch a {
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.policy__switch a:hover {
+  color: var(--ink);
+  background: rgba(246, 239, 230, 0.06);
+}
+
+.policy__switch a[aria-current="page"] {
+  color: var(--ink);
+  background: var(--accent-soft);
+  box-shadow: inset 0 0 0 1px var(--accent-line);
+}
+
+.policy__switch .btn {
+  margin-left: 0.5rem;
+  text-transform: none;
+  letter-spacing: 0.04em;
+  font-size: 0.72rem;
+}
+
+.policy__main {
+  padding: 3.4rem 0 4.5rem;
+}
+
+.policy__head {
+  max-width: 74ch;
+  padding-bottom: 2.2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.policy__head .eyebrow {
+  margin-bottom: 0.9rem;
+}
+
+.policy__head h1 {
+  font-size: clamp(2.3rem, 5vw, 3.6rem);
+  margin-bottom: 1rem;
+}
+
+.policy__summary {
+  max-width: 62ch;
+  margin: 0 0 1rem;
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+}
+
+.policy__meta {
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
+.policy__grid {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  gap: 3rem;
+  align-items: start;
+  padding-top: 2.4rem;
+}
+
+.policy__index {
+  position: sticky;
+  top: 92px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.policy__index-title {
+  margin: 0 0 0.85rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-hi);
+}
+
+.policy__index nav {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.policy__index a {
+  display: block;
+  padding: 0.4rem 0.65rem;
+  border-left: 2px solid transparent;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.policy__index a:hover {
+  color: var(--ink);
+}
+
+.policy__index a.is-active {
+  color: var(--ink);
+  border-left-color: var(--accent);
+  background: linear-gradient(90deg, var(--accent-soft), transparent 85%);
+}
+
+.policy__doc {
+  max-width: 70ch;
+}
+
+.policy__intro {
+  margin: 0 0 2rem;
+  color: var(--body);
+  font-size: 0.98rem;
+}
+
+.policy__section {
+  padding: 1.6rem 0 1.4rem;
+  border-top: 1px solid var(--line-soft);
+  scroll-margin-top: 92px;
+}
+
+.policy__section:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.policy__section-title {
+  position: relative;
+  margin: 0 0 0.75rem;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.policy__anchor {
+  margin-left: 0.5rem;
+  color: var(--accent);
+  opacity: 0;
+  font-family: var(--sans);
+  font-size: 0.8em;
+  transition: opacity 0.15s ease;
+}
+
+.policy__section-title:hover .policy__anchor,
+.policy__anchor:focus-visible {
+  opacity: 1;
+}
+
+.policy__section p {
+  margin: 0 0 0.85rem;
+  color: var(--body);
+  font-size: 0.95rem;
+  line-height: 1.72;
+}
+
+.policy__section p:last-child {
+  margin-bottom: 0;
+}
+
+.policy__section ul {
+  margin: 0 0 0.9rem;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.policy__section li {
+  position: relative;
+  padding-left: 1.15rem;
+  color: var(--body);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.policy__section li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.policy__next {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2.2rem;
+  padding: 1.2rem 1.3rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--panel);
+}
+
+.policy__next p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.policy__error {
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius-sm);
+  background: var(--panel);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.policy__error a {
+  color: var(--accent-hi);
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .policy__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.6rem;
+  }
+
+  .policy__index {
+    position: static;
+    max-height: none;
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--panel);
+  }
+
+  .policy__index nav {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    column-gap: 0.8rem;
+  }
+
+  .policy__index a {
+    border-left: 0;
+    padding: 0.3rem 0;
+  }
+
+  .policy__index a.is-active {
+    background: none;
+    color: var(--accent-hi);
+  }
+}
+
+@media (max-width: 640px) {
+  .policy__bar-inner {
+    flex-wrap: wrap;
+    padding: 0.75rem 0;
+  }
+
+  .policy__switch {
+    gap: 0.1rem;
+  }
+
+  .policy__switch .btn {
+    margin-left: 0;
+  }
+
+  .policy__main {
+    padding-top: 2.2rem;
+  }
+}
+
+@media print {
+  .policy__bar,
+  .policy__index,
+  .policy__next,
+  .skip,
+  .red-test-banner {
+    display: none !important;
+  }
+
+  body.policy {
+    background: #fff;
+    color: #111;
+  }
+
+  .policy__grid {
+    display: block;
+  }
+
+  .policy__section,
+  .policy__head {
+    border-color: #ccc;
+  }
+
+  .policy__head h1,
+  .policy__section-title {
+    color: #111;
+  }
+
+  .policy__section p,
+  .policy__section li,
+  .policy__intro {
+    color: #222;
+  }
+
+  .policy__doc {
+    max-width: none;
+  }
+}

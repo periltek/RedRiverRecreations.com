@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "generatedUtc": "2026-12-08T07:28:46.0375052Z",
+    "generatedUtc": "2026-12-08T16:27:44.4422939Z",
     "source": "ContentRoot/promotions",
     "config": {
         "defaultHoldSeconds": 10,
@@ -84,40 +84,6 @@
             "updatedUtc": "2026-12-08T04:50:00.0000000Z"
         },
         {
-            "id": "notice.construction",
-            "version": 1,
-            "tier": "flash",
-            "status": "active",
-            "title": "Still being built",
-            "kicker": "A note from The Red",
-            "line": "New listings are landing each week. If a detail looks out of date, the business is one call away.",
-            "icon": "",
-            "gallery": [],
-            "cta": {
-                "label": "",
-                "url": "",
-                "external": true
-            },
-            "embed": {
-                "html": "",
-                "title": ""
-            },
-            "listingId": "",
-            "holdSeconds": 0,
-            "startsUtc": "",
-            "endsUtc": "",
-            "priority": 20,
-            "slots": [
-                "notice"
-            ],
-            "audio": {
-                "src": "",
-                "title": "",
-                "autoLaunch": false
-            },
-            "updatedUtc": "2026-12-08T07:03:01.1104570Z"
-        },
-        {
             "id": "promo.house.flash",
             "version": 1,
             "tier": "flash",
@@ -140,7 +106,7 @@
             "holdSeconds": 0,
             "startsUtc": "",
             "endsUtc": "",
-            "priority": 10,
+            "priority": 20,
             "slots": [
                 "notice"
             ],
@@ -150,6 +116,40 @@
                 "autoLaunch": false
             },
             "updatedUtc": "2026-12-08T04:50:00.0000000Z"
+        },
+        {
+            "id": "notice.construction",
+            "version": 1,
+            "tier": "flash",
+            "status": "active",
+            "title": "Still being built",
+            "kicker": "A note from The Red",
+            "line": "New listings are landing each week. If a detail looks out of date, the business is one call away.",
+            "icon": "",
+            "gallery": [],
+            "cta": {
+                "label": "",
+                "url": "",
+                "external": true
+            },
+            "embed": {
+                "html": "",
+                "title": ""
+            },
+            "listingId": "",
+            "holdSeconds": 0,
+            "startsUtc": "",
+            "endsUtc": "",
+            "priority": 10,
+            "slots": [
+                "notice"
+            ],
+            "audio": {
+                "src": "",
+                "title": "",
+                "autoLaunch": false
+            },
+            "updatedUtc": "2026-12-08T07:03:01.1104570Z"
         },
         {
             "id": "promo.house.regional",
