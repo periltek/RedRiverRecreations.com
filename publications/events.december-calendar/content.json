@@ -1,6 +1,6 @@
 {
   "id": "events.december-calendar",
-  "version": 1,
+  "version": 2,
   "type": "html-publication",
   "title": "What's On",
   "entryPoint": "index.html",
