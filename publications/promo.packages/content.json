@@ -1,10 +1,10 @@
 {
   "id": "promo.packages",
-  "version": 1,
+  "version": 2,
   "type": "html-publication",
   "title": "Promo Packages",
   "entryPoint": "index.html",
-  "summary": "The four placements The Red sells directly, and what each one includes.",
+  "summary": "The placements The Red sells directly, what each includes, and how rates are worked out.",
   "layout": "promo",
-  "updatedUtc": "2026-12-08T05:15:00.0000000Z"
+  "updatedUtc": "2026-12-08T19:20:00.0000000Z"
 }

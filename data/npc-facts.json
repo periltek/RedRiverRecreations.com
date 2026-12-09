@@ -215,7 +215,7 @@
         {
             "id": "winter-conditions",
             "question": "What are winter conditions like in the gorge?",
-            "answer": "Short days, quiet trails, and the best light of the year on the sandstone. Ice and wet rock are the real hazards, not mileage. Carry traction, start early, and have a turn-around plan. Seasonal restrooms may be locked until spring.",
+            "answer": "Short days, quiet trails, and the clearest light of the year on the sandstone. Ice and wet rock are the real hazards, not mileage. Carry traction, start early, and have a turn-around plan. Seasonal restrooms may be locked until spring.",
             "category": "Conditions",
             "keywords": [
                 "winter",
@@ -308,7 +308,7 @@
         {
             "id": "gear-rentals",
             "question": "Can I rent gear instead of buying it?",
-            "answer": "Yes, the directory has gear and rental listings. Trailhead Outfitters is the local example: packs, poles, traction and firewood, with a conditions board at the counter. Check the listing for current rental and offer details.",
+            "answer": "The directory has gear and rental listings. Red River Outdoors is the climbing shop on Natural Bridge Road, with gear, route advice and guided trips. Check its listing for what is currently offered.",
             "category": "Directory",
             "keywords": [
                 "rent",
@@ -475,7 +475,7 @@
         {
             "id": "guide-pdf",
             "question": "Is there a guide for the content system?",
-            "answer": "Yes. The Red Content System user guide is a PDF linked from the projects section. It covers authoring a publication, publishing the manifest, listings, and the website sync.",
+            "answer": "Yes. The Red Content System user guide is a PDF linked from the projects section. It covers authoring a publication, publishing the manifest, listings, the Ad Web and promo tiers, the radio source, and the website sync.",
             "category": "About",
             "keywords": [
                 "guide",

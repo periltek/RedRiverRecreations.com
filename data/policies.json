@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "version": "2026.12.08",
+    "version": "2026.12.08.2",
     "effective": "December 8, 2026",
     "updated": "2026-12-08",
     "publisher": "Red River Recreations",
@@ -123,7 +123,10 @@
                 "title": "12. Limits on liability",
                 "body": [
                     "To the fullest extent the law allows, Red River Recreations is not liable for indirect, incidental, special, consequential or punitive damages, or for lost profits, data or goodwill, arising from your use of The Red.",
-                    "Where liability cannot be excluded, our total liability for a claim relating to The Red is limited to the greater of the amount you paid us in the twelve months before the claim, or twenty-five US dollars.",
+                    "In plain language: if something about The Red goes wrong and you believe it cost you money, the most we would owe you for that one claim is the greater of two numbers - what you paid us in the twelve months before the claim, or twenty-five US dollars. If you paid us nothing, which is true for most readers, the twenty-five dollars is the amount.",
+                    "The twenty-five dollars is a floor, not a price list. It is there so a claim is not worth nothing just because the site is free to read. It covers claims about the site, the app, publications, listings, promotions and anything else we publish, and it applies to The Red as a whole rather than to each page separately.",
+                    "This does not remove anything the law will not let us remove. It does not limit liability for fraud, for deliberate harm, or for death or personal injury caused by negligence where that cannot be limited, and it does not stop you from reporting a problem to a consumer protection office.",
+                    "Before anything formal, write to AppSupport@RedRiverRecreations.com. Almost every disagreement so far has ended with a reply and a correction, and we would rather fix a mistake than argue about it.",
                     "Some places do not allow certain limits, so part of this section may not apply to you. Nothing here limits a right that cannot legally be limited."
                 ]
             },
@@ -251,10 +254,11 @@
             },
             {
                 "id": "children",
-                "title": "10. Children",
+                "title": "10. Children and young readers",
                 "body": [
-                    "The Red is written for a general audience and is not directed at children under 13. We do not knowingly collect personal information from a child.",
-                    "If you believe a child has sent us information, write to AppSupport@RedRiverRecreations.com and we will remove it."
+                    "The Red is for anyone of any age who can use a device and wants to explore Red River Gorge digitally. It is not a children's service and it is not aimed at one age group: a family planning a trip, a teenager reading about a trail, and an adult booking a cabin all read the same pages.",
+                    "We never ask a child for a name, an address, a school, a photo or a phone number, and reading the site or the app needs no account, so nothing has to be sent to us to use it. A purchase, a tip, a subscription or a message should come from an adult, or from a young reader with an adult beside them.",
+                    "If a child has sent us something, or a young reader wants a message, a photo or an address removed, corrected or explained, write to AppSupport@RedRiverRecreations.com. Say what was sent and roughly when. We will delete it, confirm that it is gone from our side, and tell you plainly about anything we cannot reach, such as a copy already saved on a device we do not control. There is no charge for asking, and a young reader will never be in trouble with us for asking."
                 ]
             },
             {

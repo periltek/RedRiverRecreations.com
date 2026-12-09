@@ -1,10 +1,10 @@
 {
   "id": "newsletter.december.at.the.gorge",
-  "version": 9,
+  "version": 15,
   "type": "html-publication",
   "title": "December at the Gorge",
   "entryPoint": "index.html",
-  "summary": "Short days, quiet trails, and the best light of the year on the sandstone.",
+  "summary": "Short days, quiet trails, and the clearest light of the year on the sandstone.",
   "layout": "feature",
-  "updatedUtc": "2026-12-08T06:59:29.4060033Z"
+  "updatedUtc": "2026-12-08T20:33:19.9539472Z"
 }

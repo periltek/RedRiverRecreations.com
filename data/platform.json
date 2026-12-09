@@ -1,12 +1,12 @@
 {
     "schemaVersion": 1,
-    "updatedUtc": "2026-12-08T16:27:44.4582401Z",
+    "updatedUtc": "2026-12-09T01:29:36.7962481Z",
     "site": {
         "title": "The Red - Regional Platform",
         "eyebrow": "serving the Red River Gorge & Natural Bridge",
         "tagline": "A platform designed and dedicated for informational coverage of the Red River Gorge & Natural Bridge regions of Eastern Kentucky.",
         "description": "The Red is an independent field guide to the Red River Gorge & Natural Bridge. We write about the region, keep a directory of the places around it, and build the app that carries both off-grid.",
-        "notice": "As the Red Platform is developed, some pages, details, and general information, features, or services may change. Both the online site and the mobile app are open for public testing. If you experience an issue, please contact AppSupport@RedRiverRecreations.com. A live bug tracker will be available in time.\n\nThe Red Dev",
+        "notice": "As the Red Platform is developed, some pages, details, and general information, features, or services may change. Both the online site and the mobile app are open for public testing. If you experience an issue, please contact AppSupport@RedRiverRecreations.com. A live bug tracker will be available in time.\n\nThe Red is built and maintained by a small independent team in eastern Kentucky. Thank you for testing it with us, and for telling us what does not work.",
         "heroImage": "assets/img/hero.png",
         "heroImageAlt": "Layered ridgelines and a sandstone arch at dusk in the Red River Gorge",
         "brandMark": "assets/img/brand-2.svg"
@@ -17,13 +17,13 @@
         "description": "The Red River Gorge sits inside the Daniel Boone National Forest, about an hour southeast of Lexington. Natural Bridge, Sky Bridge, and the Sheltowee Trace anchor a network of trails that run from quiet creek bottoms to exposed ridge walks. The communities around Slade, Stanton, and Pine Ridge keep the place fed, housed, and worth the drive.",
         "fieldNote": "Conditions change faster than any page. Nada Tunnel can drop to one lane at dawn, seasonal restrooms lock until spring, and ice lingers on shaded rock. Check before you drive out.",
         "seasonTitle": "Winter on the ridge",
-        "seasonBody": "Short days, quiet trails, and the best light of the year on the sandstone. The overlooks open up when the leaves are gone, parking gets easier, and a thermos tastes better at the end of a cold mile.",
+        "seasonBody": "Short days, quiet trails, and the clearest light of the year on the sandstone. The overlooks open up when the leaves are gone, parking gets easier, and a thermos tastes better at the end of a cold mile.",
         "image": "assets/img/contours.svg",
         "imageAlt": "Layered contour lines of the Red River Gorge",
         "highlights": [
             {
                 "name": "Natural Bridge",
-                "note": "The classic loop, best early before the midday crowd."
+                "note": "The classic loop. Go early, before the midday crowd."
             },
             {
                 "name": "Sky Bridge",
@@ -57,8 +57,8 @@
     "app": {
         "name": "The Red",
         "status": "In development - beta available",
-        "summary": "A field guide that keeps working after the signal drops. Region notes, local places, events, offers and every issue we publish - saved to your phone, ready at the trailhead.",
-        "note": "The app is in live development and for Android and iOS. Progress notes go up on Facebook as each piece lands.",
+        "summary": "A field guide that keeps working after the signal drops. Region notes, local places, events, promos and every issue we publish - saved to your phone, ready at the trailhead.",
+        "note": "The app is in live development for Android and iOS. Progress notes go up on Facebook as each piece lands.",
         "platforms": [
             "Android - 2026/2027",
             "iOS - 2027/2028"
@@ -88,7 +88,7 @@
             "label": "Ko-fi",
             "handle": "@thereddeveloper",
             "url": "https://ko-fi.com/thereddeveloper",
-            "note": "Support the work and keep the region coverage independent. Every tip & donation helps the app stay independent and grow. Promos, various product, & more are planned."
+            "note": "Support the work and keep the region coverage independent. Every tip and donation helps the app stay independent and grow. Promos, products, and more are planned."
         },
         {
             "key": "facebook",
@@ -117,7 +117,7 @@
         {
             "kind": "Local Directory",
             "title": "The Red Directory",
-            "summary": "Hours, directions and this week's offers, kept by the places around the gorge.",
+            "summary": "Hours, directions and local notes, kept by the places around the gorge.",
             "status": "System structuring complete - Data Entry Needed",
             "label": "Browse listings",
             "url": "listings.html"
@@ -125,7 +125,7 @@
         {
             "kind": "Channel",
             "title": "RRG TV",
-            "summary": "Our official YouTube channel is where a large variety of content is planned for release as we build the platform. From local lore, spooky camping stories, virtual 360 degree tours, & more.",
+            "summary": "Our official YouTube channel, where we are planning local lore, camping stories, virtual tours, and more as the platform grows.",
             "status": "In Planning & Development",
             "label": "Watch on YouTube",
             "url": "https://www.youtube.com/@RedRiverRecs"
@@ -164,7 +164,7 @@
     "radio": {
         "enabled": true,
         "streamUrl": "https://github.com/periltek/RedRiverRecreations.com/raw/refs/heads/main/RedRadioStream.ogg",
-        "cacheToken": "20261208162744",
+        "cacheToken": "20261209012936",
         "title": "The Red Radio",
         "subtitle": "Red River Gorge",
         "artwork": "assets/img/radio/plate.svg",

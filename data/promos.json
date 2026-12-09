@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "generatedUtc": "2026-12-08T16:27:44.4422939Z",
+    "generatedUtc": "2026-12-08T20:58:33.5879517Z",
     "source": "ContentRoot/promotions",
     "config": {
         "defaultHoldSeconds": 10,
@@ -54,8 +54,8 @@
             "version": 1,
             "tier": "premium",
             "status": "active",
-            "title": "This block is yours",
-            "kicker": "Premium placement - on your own listing",
+            "title": "Advertise Here",
+            "kicker": "Premium placement - See your own listing",
             "line": "A gallery, a video and your current offer, on the page people already found.",
             "icon": "",
             "gallery": [],
@@ -81,7 +81,7 @@
                 "title": "",
                 "autoLaunch": false
             },
-            "updatedUtc": "2026-12-08T04:50:00.0000000Z"
+            "updatedUtc": "2026-12-08T18:45:38.5241427Z"
         },
         {
             "id": "promo.house.flash",
@@ -295,7 +295,7 @@
             "title": "Promo Packages",
             "kicker": "In-house placements, sold directly",
             "line": "Premier, Premium, Basic and Flash placements for local businesses.",
-            "icon": "",
+            "icon": "assets/img/promos/red-cent.svg",
             "gallery": [],
             "cta": {
                 "label": "See the packages",

@@ -31,6 +31,9 @@
   var scrubbing = false;
   var failed = false;
 
+  // Inside the app the webview hands playback to the native tuner, so two streams never run.
+  var bridgePlaying = false;
+
   // ---- Small helpers ---------------------------------------------------------
 
   function el(tag, className, text) {
@@ -72,8 +75,13 @@
     if (ui && ui.widget) { ui.widget.setAttribute('data-signal', value); }
   }
 
+  function bridged() {
+    return !!(window.RedBridge && typeof window.RedBridge.request === 'function' &&
+      window.RedBridge.isAttached && window.RedBridge.isAttached());
+  }
+
   function isPlaying() {
-    return !!audio && !audio.paused; // the single audio element this page owns
+    return bridged() ? bridgePlaying : (!!audio && !audio.paused);
   }
 
   // ---- Panel -----------------------------------------------------------------
@@ -284,6 +292,19 @@
       return;
     }
 
+    if (bridged()) {
+      bridgePlaying = true;
+      setSignal('live');
+      setStatus('Tuning\u2026');
+      window.RedBridge.request('radio', {
+        action: 'play',
+        src: src,
+        title: notice ? notice.title : stationTitle
+      });
+      syncKnobs();
+      return;
+    }
+
     var a = ensureAudio();
     if (a.getAttribute('data-src') !== src) {
       a.setAttribute('data-src', src);
@@ -351,6 +372,21 @@
   }
 
   function togglePlay() {
+    if (bridged()) {
+      openPanel();
+
+      if (bridgePlaying) {
+        bridgePlaying = false;
+        setStatus('Paused.');
+        syncKnobs();
+        window.RedBridge.request('radio', { action: 'pause' });
+        return;
+      }
+
+      playCurrent();
+      return;
+    }
+
     if (isPlaying()) {
       audio.pause();
       return;
@@ -363,10 +399,22 @@
   function stopPlayback() {
     notice = null;
     updatePlate();
+
+    if (bridged()) {
+      bridgePlaying = false;
+      window.RedBridge.request('radio', { action: 'stop' });
+      if (ui) { ui.tuner.disabled = true; }
+      setStatus('Press play to tune in.');
+      syncKnobs();
+      return;
+    }
+
     resetPlayback();
   }
 
   function seekBy(seconds) {
+    // The native tuner owns its own timeline, so rew/ff stay out of its way.
+    if (bridged()) { return; }
     if (!audio || !isFinite(audio.duration) || audio.duration <= 0) { return; }
     audio.currentTime = Math.max(0, Math.min(audio.duration, audio.currentTime + seconds));
     onTime();
@@ -492,6 +540,12 @@
     stop.addEventListener('click', stopPlayback);
     rewind.addEventListener('click', function () { seekBy(-10); });
     forward.addEventListener('click', function () { seekBy(10); });
+
+    if (bridged()) {
+      rewind.disabled = true;
+      forward.disabled = true;
+      tuner.disabled = true;
+    }
 
     tuner.addEventListener('input', function () {
       scrubbing = true;

@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "generatedUtc": "2026-12-08T16:27:44.4255249Z",
+    "generatedUtc": "2026-12-08T20:58:33.5741372Z",
     "source": "ContentRoot/listings",
     "listings": [
         {
@@ -14,7 +14,7 @@
                 "exposed",
                 "sunrise"
             ],
-            "summary": "An exposed ridge walk to Courthouse Rock, with the best long view in the gorge.",
+            "summary": "An exposed ridge walk to Courthouse Rock, with a long view across the gorge.",
             "intro": "Auxier Ridge Trail #204 follows an open spine of rock with drops on both sides, then links to Courthouse Rock and Double Arch. The full out-and-back is about five miles with real exposure; wind, ice and afternoon storms change the plan fast. Start early and carry water.",
             "address": "Auxier Ridge Trail #204, Pine Ridge, KY 41360",
             "directions": "Park at the Double Arch trailhead on KY-715 and walk the connector to the Auxier Ridge trail.",
@@ -383,7 +383,7 @@
                 "rain day",
                 "education"
             ],
-            "summary": "One of the world's largest venomous snake collections, ten minutes from Natural Bridge.",
+            "summary": "A working venom lab with a large collection of venomous snakes, ten minutes from Natural Bridge.",
             "intro": "The Kentucky Reptile Zoo is a working venom lab as much as a zoo: keepers milk snakes for research and antivenom work, and tours explain how that happens. Expect close-up viewing of rattlesnakes, cobras and native Kentucky species, plus a tortoise yard. It is small, and most visitors spend about an hour.",
             "address": "200 L&E Railroad Pl, Slade, KY 40376",
             "directions": "On KY-11 in Slade, signed from the parkway exit; gravel parking in front.",
@@ -647,7 +647,7 @@
                 "lodge",
                 "family"
             ],
-            "summary": "A 2,000-acre resort park built around Kentucky's best-known sandstone arch.",
+            "summary": "A 2,000-acre resort park built around Natural Bridge, the arch that gives the area its name.",
             "intro": "Natural Bridge State Resort Park protects the arch that gave the area its name, along with roughly 20 miles of trails, a lodge, cottages, campgrounds and a seasonal pool. The original trail to the arch is steep and short; the Rock Garden and Balanced Rock trails add variety, and the Sky Lift saves the climb on the way up. Hemlock Lodge and Sandstone Arches restaurant sit at the base. Trails are open daylight hours year-round; some facilities run seasonally.",
             "address": "2135 Natural Bridge Rd, Slade, KY 40376",
             "directions": "Mountain Parkway exit 33, then south on KY-11 about two miles to the park entrance. Follow signs to the lodge, campground or skylift.",
@@ -724,7 +724,7 @@
             "intro": "For six seasons the farmers market has set up at Natural Bridge State Resort Park with vegetables, fruit, meat, eggs, baked goods, soap, pottery and flowers from dozens of vendors across the region. It runs on Saturday mornings from May through October, with a holiday market in November. Come early if you want the produce; the music and the shade are part of the draw.",
             "address": "607 Skylift Dr, Slade, KY 40376",
             "directions": "At Natural Bridge State Resort Park next to the Sky Lift, a short drive off KY-11.",
-            "phone": "606-548-3639",
+            "phone": "(606) 548-3639",
             "email": "redrivergorgefarmersmarket@gmail.com",
             "website": "https://rrgfm.com",
             "hours": [
@@ -761,7 +761,7 @@
             "intro": "The general store is the closest thing to a grocery run inside the gorge corridor: dry goods, condiments, snacks, local coffee, toiletries and the camping gear people most often leave at home. It also stocks firewood, Red River Gorge souvenirs and a scoop counter that has become a habit on the drive out. Winter hours are short, so check the season before making it your only stop.",
             "address": "1321 Natural Bridge Rd, Slade, KY 40376",
             "directions": "On KY-11 (Natural Bridge Road) between Slade and the state park, on the right as you head north.",
-            "phone": "606-668-5917",
+            "phone": "(606) 668-5917",
             "email": "adrienne@redrivergorgegeneralstore.com",
             "website": "https://redrivergorgegeneralstore.com",
             "hours": [

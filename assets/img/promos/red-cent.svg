@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Red cent">
+  <defs>
+    <linearGradient id="copper" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#f0a271"/>
+      <stop offset="0.42" stop-color="#cf7444"/>
+      <stop offset="1" stop-color="#8c3d20"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd9c0"/>
+      <stop offset="1" stop-color="#7a3419"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#rim)"/>
+  <circle cx="32" cy="32" r="27" fill="url(#copper)"/>
+  <circle cx="32" cy="32" r="23.5" fill="none" stroke="#63290f" stroke-width="1" opacity="0.5"/>
+  <path d="M19 45V31c0-7.2 5.8-13 13-13s13 5.8 13 13v14" fill="none" stroke="#4a1c0c" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M19 45V31c0-7.2 5.8-13 13-13s13 5.8 13 13v14" fill="none" stroke="#ffe4d2" stroke-width="1.3" stroke-linecap="round" opacity="0.45"/>
+  <path d="M25 45v-9c0-3.9 3.1-7 7-7s7 3.1 7 7v9" fill="#b45a30" opacity="0.55"/>
+</svg>

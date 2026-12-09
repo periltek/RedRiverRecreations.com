@@ -555,6 +555,7 @@ p { margin: 0 0 1rem; }
 .offer-panel h2 { margin-bottom: 0.5rem; }
 .offer-panel p { margin: 0; color: var(--body); max-width: 54ch; }
 .offer-panel .btn { white-space: nowrap; }
+.offer-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
 
 /* ---------- projects ---------- */
 

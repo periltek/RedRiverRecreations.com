@@ -1,22 +1,22 @@
 {
     "schemaVersion": 1,
-    "generatedUtc": "2026-12-08T16:27:44.0237446Z",
-    "manifestVersion": "2026.12.08.162743",
+    "generatedUtc": "2026-12-08T20:58:33.2079936Z",
+    "manifestVersion": "2026.12.08.205833",
     "appVersion": "1.0.0",
     "source": "ContentRoot/manifest.json",
     "packages": [
         {
             "id": "newsletter.december.at.the.gorge",
-            "version": 9,
+            "version": 15,
             "type": "html-publication",
             "title": "December at the Gorge",
-            "summary": "Short days, quiet trails, and the best light of the year on the sandstone.",
+            "summary": "Short days, quiet trails, and the clearest light of the year on the sandstone.",
             "layout": "feature",
             "label": "Newsletter",
             "entryPoint": "index.html",
-            "sizeBytes": 1818191,
-            "sha256": "b850267f56b4657317aaf262405bda97f4cc1033afb0335866abf613c600198c",
-            "updatedUtc": "2026-12-08T06:59:29.4060033Z",
+            "sizeBytes": 1818986,
+            "sha256": "8ba3d759cbfffd462631f0c3ca9f7999d2875c250e826f98294f3967ccf5136d",
+            "updatedUtc": "2026-12-08T20:33:19.9539472Z",
             "webPath": "publications/newsletter.december.at.the.gorge/index.html"
         },
         {
@@ -63,16 +63,16 @@
         },
         {
             "id": "promo.packages",
-            "version": 1,
+            "version": 2,
             "type": "html-publication",
             "title": "Promo Packages",
-            "summary": "The four placements The Red sells directly, and what each one includes.",
+            "summary": "The placements The Red sells directly, what each includes, and how rates are worked out.",
             "layout": "promo",
             "label": "Promos",
             "entryPoint": "index.html",
-            "sizeBytes": 6341,
-            "sha256": "2c84747a24c188ed8a2bee8de219eb35a4c98457b8049d21f1b58242fe281b2e",
-            "updatedUtc": "2026-12-08T05:15:00.0000000Z",
+            "sizeBytes": 6880,
+            "sha256": "13c682c8e4764f2ba030061465d141f94d96084058a020f8168b21090b92ff47",
+            "updatedUtc": "2026-12-08T19:20:00.0000000Z",
             "webPath": "publications/promo.packages/index.html"
         }
     ]

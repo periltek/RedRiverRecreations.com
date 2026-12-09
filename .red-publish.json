@@ -1,5 +1,5 @@
 {
-    "generatedUtc": "2026-12-08T16:27:44.6421372Z",
+    "generatedUtc": "2026-12-09T01:29:36.9588542Z",
     "files": [
         "listing.html",
         "listings.html",
@@ -36,6 +36,7 @@
         "assets/js/listings.js",
         "assets/js/policy.js",
         "assets/js/publication.js",
+        "assets/js/red-bridge.js",
         "assets/js/red-radio.js",
         "assets/js/site.js",
         "listings/auxier-ridge/index.html",
@@ -80,11 +81,13 @@
         "publications/guide.hiking-basics/content.json",
         "publications/guide.hiking-basics/index.html",
         "publications/newsletter.december.at.the.gorge/content.json",
+        "publications/newsletter.december.at.the.gorge/draft.json",
         "publications/newsletter.december.at.the.gorge/index.html",
         "publications/newsletter.the.red/content.json",
         "publications/newsletter.the.red/index.html",
         "publications/promo.packages/content.json",
         "publications/promo.packages/index.html",
+        "assets/img/promos/red-cent.svg",
         "assets/img/radio/plate.svg",
         "listings/miguels-pizza/photos/evening-counter.jpg",
         "publications/events.december-calendar/images/hero.svg",
