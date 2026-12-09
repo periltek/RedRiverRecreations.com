@@ -110,6 +110,28 @@
       });
     }
 
+    var renderRegionList = function (target, rows, core) {
+      if (!target || !Array.isArray(rows)) { return; }
+      target.innerHTML = '';
+      rows.forEach(function (place) {
+        var item = document.createElement('li');
+        var name = document.createElement('strong');
+        name.textContent = place.name || '';
+        var note = document.createElement('span');
+        var parts = [];
+        if (place.summary) { parts.push(place.summary); }
+        if (place.features) { parts.push((core ? 'Features: ' : 'Role: ') + place.features + '.'); }
+        if (place.bestFor) { parts.push((core ? 'Best for: ' : 'Notable: ') + place.bestFor + '.'); }
+        note.textContent = parts.join(' ');
+        item.appendChild(name);
+        item.appendChild(note);
+        target.appendChild(item);
+      });
+    };
+
+    renderRegionList(document.getElementById('region-districts'), region.districts, true);
+    renderRegionList(document.getElementById('region-communities'), region.communities, false);
+
     var regionKnow = $('#region-know');
     if (regionKnow && Array.isArray(region.knowBefore)) {
       regionKnow.innerHTML = '';

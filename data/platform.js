@@ -21,6 +21,106 @@ window.RED_PLATFORM = {
         "seasonBody": "Short days, quiet trails, and the clearest light of the year on the sandstone. The overlooks open up when the leaves are gone, parking gets easier, and a thermos tastes better at the end of a cold mile.",
         "image": "assets/img/contours.svg",
         "imageAlt": "Layered contour lines of the Red River Gorge",
+        "districts": [
+            {
+                "name": "Natural Bridge",
+                "summary": "Most recognized destination and home to the region's largest natural sandstone arch.",
+                "features": "Natural Bridge Arch, Sky Lift, Hemlock Lodge, Whittleton Trail",
+                "bestFor": "First-time visitors, families, sightseeing"
+            },
+            {
+                "name": "Nada",
+                "summary": "Historic entrance corridor into the Gorge and traditional gateway into the interior.",
+                "features": "Nada Tunnel, Chimney Top Rock, access corridors",
+                "bestFor": "Scenic drives, photography"
+            },
+            {
+                "name": "Gladie",
+                "summary": "Educational and interpretive center of the Gorge.",
+                "features": "Gladie Visitor Center, exhibits, trail access",
+                "bestFor": "Learning, trip planning"
+            },
+            {
+                "name": "Sky Bridge",
+                "summary": "Northern Gorge district known for arches and dramatic overlooks.",
+                "features": "Sky Bridge, Double Arch, Courthouse Rock",
+                "bestFor": "Hiking, photography"
+            },
+            {
+                "name": "Koomer Ridge",
+                "summary": "Major camping and trailhead hub.",
+                "features": "Koomer Ridge Campground, Hidden Arch",
+                "bestFor": "Camping, backpacking"
+            },
+            {
+                "name": "Tunnel Ridge",
+                "summary": "Ridgeline corridor connecting major trails and overlooks.",
+                "features": "Gray's Arch access, Pinch-Em-Tight Trail",
+                "bestFor": "Exploration, hiking"
+            },
+            {
+                "name": "Auxier Ridge",
+                "summary": "One of the most scenic ridge systems in the Gorge.",
+                "features": "Auxier Ridge Trail, Courthouse Rock",
+                "bestFor": "Scenic hiking"
+            },
+            {
+                "name": "Indian Creek",
+                "summary": "Major climbing and recreation district.",
+                "features": "Climbing routes, creek valleys",
+                "bestFor": "Rock climbing"
+            },
+            {
+                "name": "Rock Bridge",
+                "summary": "Southern district centered around Kentucky's natural bridge spanning water.",
+                "features": "Rock Bridge, Swift Camp Creek",
+                "bestFor": "Nature walks, photography"
+            }
+        ],
+        "communities": [
+            {
+                "name": "Slade",
+                "summary": "Primary tourism community of the Gorge.",
+                "features": "Main tourism hub",
+                "bestFor": "Lodging, dining, campgrounds"
+            },
+            {
+                "name": "Rogers",
+                "summary": "Eastern gateway with access to northern and eastern trails.",
+                "features": "Recreation access community",
+                "bestFor": "Cabins and trail access"
+            },
+            {
+                "name": "Pine Ridge",
+                "summary": "Small community along the KY-715 corridor.",
+                "features": "Access corridor",
+                "bestFor": "Scenic drives and lodging"
+            },
+            {
+                "name": "Campton",
+                "summary": "Southern service center and Wolfe County seat.",
+                "features": "Major southern gateway",
+                "bestFor": "Groceries, fuel, dining"
+            },
+            {
+                "name": "Stanton",
+                "summary": "Largest nearby commercial center.",
+                "features": "Primary western gateway",
+                "bestFor": "Shopping and services"
+            },
+            {
+                "name": "Beattyville",
+                "summary": "Eastern gateway and Lee County seat.",
+                "features": "Eastern regional hub",
+                "bestFor": "River access and local history"
+            },
+            {
+                "name": "Zachariah",
+                "summary": "Rural southern community serving lesser-traveled areas.",
+                "features": "Secondary gateway",
+                "bestFor": "Rural access routes"
+            }
+        ],
         "highlights": [
             {
                 "name": "Natural Bridge",
