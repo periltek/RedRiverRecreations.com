@@ -339,3 +339,75 @@ body.red-ad-banner-on .red-radio {
     transition: none !important;
   }
 }
+
+/* ---- Landscape phones: the set becomes a side panel ----------------------- */
+/* A 390px-tall screen leaves little room under the bottom bars. The open set
+   turns into a right-hand column with its own scroll, stays on screen, and the
+   cabinet shrinks so it does not sit on the bottom stack. Portrait and desktop
+   keep the corner placement above. */
+
+@media (orientation: landscape) and (max-height: 520px) {
+  .red-radio,
+  body.red-ad-banner-on .red-radio {
+    right: 10px;
+    bottom: calc(var(--red-ad-bottom-lift, 0px) + 8px);
+  }
+
+  .red-radio__toggle {
+    width: 76px;
+    height: 42px;
+  }
+
+  .red-radio__body,
+  .red-radio[data-drop="above"] .red-radio__body,
+  .red-radio[data-drop="below"] .red-radio__body {
+    position: fixed;
+    top: auto;
+    right: 8px;
+    bottom: calc(var(--red-ad-bottom-lift, 0px) + 52px);
+    left: auto;
+    width: min(420px, 52vw);
+    max-height: calc(100vh - var(--red-ad-bottom-lift, 0px) - 64px);
+    max-height: calc(100dvh - var(--red-ad-bottom-lift, 0px) - 64px);
+    padding: 10px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-radius: 14px;
+  }
+
+  .red-radio__plate {
+    padding: 7px 10px;
+  }
+
+  .red-radio__plate-title {
+    font-size: 0.76rem;
+    letter-spacing: 0.12em;
+  }
+
+  .red-radio__plate-place {
+    font-size: 0.6rem;
+  }
+
+  .red-radio__face {
+    gap: 6px;
+    margin-top: 6px;
+  }
+
+  .red-radio__grille {
+    height: 14px;
+  }
+
+  .red-radio__knob {
+    height: 30px;
+    font-size: 0.76rem;
+  }
+
+  .red-radio__status {
+    font-size: 0.68rem;
+  }
+
+  .red-radio__bubble {
+    right: 84px;
+    max-width: min(240px, 48vw);
+  }
+}

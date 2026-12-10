@@ -730,3 +730,53 @@ body.reader { height: 100vh; height: 100dvh; overflow: hidden; display: flex; fl
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .btn:hover, .project-card:hover, .pub-card:hover, .connect-card:hover { transform: none; }
 }
+
+/* ---- Landscape phones: keep the page above the bottom bars ---------------- */
+/* Short landscape screens lose the top of the page to tall chrome. Trim the
+   top bar, hero and section spacing so the content stays in view beside the
+   slimmed bottom bars defined in ad-layer.css. */
+
+@media (orientation: landscape) and (max-height: 520px) {
+  .topbar__inner {
+    min-height: 54px;
+    gap: 1rem;
+  }
+
+  .brand__sub {
+    display: none;
+  }
+
+  h1 {
+    font-size: clamp(1.7rem, 4.4vw, 2.4rem);
+  }
+
+  h2 {
+    font-size: clamp(1.3rem, 2.6vw, 1.8rem);
+  }
+
+  .hero {
+    padding-top: 0.4rem;
+  }
+
+  .hero__grid {
+    gap: 1.4rem;
+    padding: clamp(1rem, 2.4vw, 1.6rem);
+  }
+
+  .hero .lede {
+    margin-bottom: 1.1rem;
+  }
+
+  .section {
+    padding: clamp(1.6rem, 3vw, 2.4rem) 0;
+  }
+
+  .footer {
+    padding: 1.6rem 0 1.2rem;
+  }
+
+  .footer__inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.4rem;
+  }
+}

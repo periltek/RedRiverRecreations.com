@@ -1,0 +1,301 @@
+/* Page tools: Check for Content Update, Help, the guided tour and its first-visit offer.
+   Paired with assets/js/site-help.js. The offer card reuses the .red-ad-modal styles
+   from ad-layer.css, so it reads exactly like the regional alert it replaces. */
+
+/* ---------- Header tools ---------- */
+
+.red-chrome {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: 0.2rem;
+  flex: none;
+}
+
+.red-chrome__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.6rem;
+  background: transparent;
+  border: 1px solid rgba(216, 206, 196, 0.28);
+  border-radius: 6px;
+  color: var(--muted, #b9ada2);
+  font-family: inherit;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.red-chrome__btn:hover,
+.red-chrome__btn:focus-visible {
+  color: var(--ink, #ffffff);
+  border-color: var(--accent, #e16060);
+  background: rgba(225, 96, 96, 0.1);
+  outline: none;
+}
+
+.red-chrome__btn[disabled] {
+  color: #8a8078;
+  border-color: rgba(216, 206, 196, 0.16);
+  cursor: progress;
+}
+
+.red-chrome__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.05rem;
+  height: 1.05rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 0.62rem;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.red-chrome__btn[data-red-action="refresh"] .red-chrome__icon {
+  border: 0;
+  border-radius: 0;
+  font-size: 0.9rem;
+}
+
+.red-chrome__btn[data-red-action="refresh"][data-busy="true"] .red-chrome__icon {
+  animation: red-chrome-spin 0.9s linear infinite;
+}
+
+@keyframes red-chrome-spin {
+  to { transform: rotate(360deg); }
+}
+
+.red-help-launch.is-pulsing {
+  animation: red-help-pulse 1.4s ease 2;
+}
+
+@keyframes red-help-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(225, 96, 96, 0); border-color: rgba(216, 206, 196, 0.28); }
+  40% { box-shadow: 0 0 0 6px rgba(225, 96, 96, 0.28); border-color: var(--accent, #e16060); }
+}
+
+/* ---------- Guided tour ---------- */
+
+.red-tour {
+  position: fixed;
+  inset: 0;
+  z-index: 2147482600;
+  pointer-events: none;
+}
+
+.red-tour__catcher {
+  position: fixed;
+  inset: 0;
+  pointer-events: auto;
+  background: transparent;
+  cursor: default;
+}
+
+.red-tour__spot {
+  position: fixed;
+  border: 2px solid var(--accent, #e16060);
+  border-radius: 10px;
+  box-shadow: 0 0 0 9999px rgba(10, 9, 9, 0.8);
+  pointer-events: none;
+  transition: left 0.22s ease, top 0.22s ease, width 0.22s ease, height 0.22s ease;
+}
+
+.red-tour__card {
+  position: fixed;
+  z-index: 1;
+  width: min(420px, calc(100vw - 24px));
+  padding: 20px 20px 16px;
+  background: #1e1c1b;
+  border: 1px solid #3a2f2c;
+  border-top: 4px solid var(--accent, #e16060);
+  border-radius: 10px;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.6);
+  color: #d8cec4;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  pointer-events: auto;
+}
+
+.red-tour__kicker {
+  margin: 0 0 8px;
+  color: var(--accent, #e16060);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.red-tour__title {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-family: Bevan, Arvo, Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: normal;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.red-tour__text {
+  margin: 0 0 14px;
+}
+
+.red-tour__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.red-tour__count {
+  margin-right: auto;
+  color: #9b9086;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+}
+
+.red-tour__next,
+.red-tour__back,
+.red-tour__skip {
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+
+.red-tour__next {
+  background: var(--accent, #e16060);
+  border: 1px solid #f17070;
+  color: #ffffff;
+}
+
+.red-tour__next:hover { background: #f17070; }
+
+.red-tour__back {
+  background: transparent;
+  border: 1px solid #4a3d39;
+  color: #d8cec4;
+}
+
+.red-tour__back:hover:enabled { border-color: #7a665f; color: #ffffff; }
+
+.red-tour__back[disabled] { opacity: 0.4; cursor: default; }
+
+.red-tour__skip {
+  padding: 8px 4px;
+  background: transparent;
+  border: 0;
+  color: #9b9086;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.red-tour__skip:hover { color: #ffffff; }
+
+.red-tour__card :focus-visible {
+  outline: 2px solid var(--accent, #e16060);
+  outline-offset: 2px;
+}
+
+/* ---------- First-visit offer ---------- */
+
+.red-tour-offer .red-ad-modal__card {
+  border-top-color: var(--accent, #e16060);
+  transition: transform 0.55s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.55s ease;
+}
+
+.red-tour-offer__note {
+  margin: 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent, #e16060);
+  background: #252120;
+  color: #b9ada2;
+  font-size: 0.9rem;
+}
+
+.red-tour-offer__card.is-leaving {
+  opacity: 0;
+}
+
+/* The actions row is a flex box, so [hidden] needs a rule of its own. */
+.red-tour-offer__card [hidden] {
+  display: none !important;
+}
+
+/* A slim, screen-reader-safe line for the refresh state. */
+.red-chrome__live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Small screens and landscape ---------- */
+
+@media (max-width: 1400px) {
+  .topbar__inner { gap: 1.2rem; }
+}
+
+/* Below this width the tools take their own row instead of squeezing the nav. */
+@media (max-width: 1180px) {
+  .topbar__inner { flex-wrap: wrap; }
+
+  .red-chrome {
+    width: 100%;
+    justify-content: flex-end;
+    margin-left: 0;
+    padding-bottom: 0.25rem;
+    order: 3;
+  }
+}
+
+@media (max-width: 720px) {
+  .red-chrome {
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .red-chrome__btn {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding: 0.4rem 0.5rem;
+    font-size: 0.58rem;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.25;
+  }
+}
+
+/* Landscape phones: keep the tools on one line and the tour card compact. */
+@media (max-height: 480px) and (orientation: landscape) {
+  .red-chrome__btn { padding: 0.3rem 0.45rem; }
+  .red-tour__card { padding: 14px 16px 12px; font-size: 0.9rem; }
+  .red-tour__title { font-size: 1.05rem; }
+  .red-tour__text { margin-bottom: 10px; }
+  .red-tour__card { max-height: calc(100vh - 20px); overflow-y: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .red-tour__spot { transition: none; }
+  .red-tour-offer .red-ad-modal__card { transition: none; }
+  .red-chrome__btn[data-red-action="refresh"][data-busy="true"] .red-chrome__icon { animation: none; }
+  .red-help-launch.is-pulsing { animation: none; }
+}
+
+@media print {
+  .red-chrome,
+  .red-tour,
+  .red-tour-offer { display: none !important; }
+}

@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "generatedUtc": "2026-12-10T15:13:39.1348982Z",
+    "generatedUtc": "2026-12-10T15:20:45.7965338Z",
     "source": "ContentRoot/listings",
     "listings": [
         {
@@ -27,14 +27,19 @@
                     "time": "Daylight hours"
                 }
             ],
-            "photos": [],
+            "photos": [
+                {
+                    "src": "photos/digi-doc-coming-soon.png",
+                    "alt": ""
+                }
+            ],
             "promotions": [],
             "events": [],
             "offers": [],
             "media": [],
             "packageId": "",
             "packageLabel": "",
-            "updatedUtc": "2026-12-10T15:13:38.6503527Z"
+            "updatedUtc": "2026-12-10T15:20:45.3012097Z"
         },
         {
             "id": "bedrock-rrg",

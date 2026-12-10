@@ -893,3 +893,138 @@ body.red-ad-premier-on.red-ad-banner-on {
   color: #ffffff;
   border-color: #ff8a7a;
 }
+
+/* ---- Landscape phones: one slim line per bar ------------------------------ */
+/* On a 390px-tall screen the testing notice and the Premier bar used to take a
+   third of the page. Both become one short line, and the Premier bar pulls in
+   from the edges so the bottom row reads as a single strip. The Basic banner
+   keeps its own space but shrinks to a compact card. */
+
+@media (orientation: landscape) and (max-height: 520px) {
+  /* The testing notice lives in notice.css; this override only shortens it. */
+  .red-test-banner {
+    flex-wrap: nowrap;
+    gap: 8px;
+    padding: 3px 10px;
+    font-size: 0.7rem;
+    line-height: 1.3;
+  }
+
+  .red-test-banner-text {
+    max-width: none;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  .red-test-banner-button {
+    flex: 0 0 auto;
+    padding: 2px 8px;
+    font-size: 0.66rem;
+  }
+
+  .red-ad-premier {
+    right: 8px;
+    left: auto;
+    width: min(440px, 70vw);
+    border-left: 2px solid #e16060;
+    border-radius: 8px 8px 0 0;
+    box-shadow: 0 -6px 18px rgba(0, 0, 0, 0.4);
+  }
+
+  .red-ad-premier__link,
+  .red-ad-premier[data-state="stacked"] .red-ad-premier__link {
+    gap: 8px;
+    padding: 4px 10px;
+    justify-content: flex-start;
+  }
+
+  .red-ad-premier__tag,
+  .red-ad-premier__kicker,
+  .red-ad-premier__line {
+    display: none;
+  }
+
+  .red-ad-premier__icon,
+  .red-ad-premier[data-state="stacked"] .red-ad-premier__icon {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+  }
+
+  .red-ad-premier__body {
+    flex: 1 1 auto;
+  }
+
+  .red-ad-premier__title,
+  .red-ad-premier[data-state="stacked"] .red-ad-premier__title {
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+
+  .red-ad-premier__cta,
+  .red-ad-premier[data-state="stacked"] .red-ad-premier__cta {
+    padding: 2px 7px;
+    font-size: 0.64rem;
+  }
+
+  /* A short landscape screen has no room for the box ad; the Premier line carries it. */
+  .red-ad-slot {
+    display: none;
+  }
+
+  .red-ad {
+    width: min(360px, 72vw);
+    gap: 8px;
+    padding: 4px 30px 4px 8px;
+  }
+
+  .red-ad__icon {
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+  }
+
+  .red-ad__title {
+    font-size: 0.8rem;
+  }
+
+  .red-ad__line,
+  .red-ad__kicker {
+    display: none;
+  }
+
+  .red-ad__cta {
+    padding: 3px 7px;
+    font-size: 0.66rem;
+  }
+
+  /* The footer only needs the measured stack, not a second block of padding. */
+  body.red-ad-banner-on,
+  body.red-ad-premier-on,
+  body.red-ad-premier-on.red-ad-banner-on {
+    padding-bottom: calc(var(--red-ad-bottom-lift, 0px) + 8px);
+  }
+
+  .red-ad-modal {
+    padding: 2vh 10px 10px;
+  }
+
+  .red-ad-modal__card {
+    padding: 16px 16px 14px;
+    font-size: 0.9rem;
+  }
+
+  .red-ad-modal__title {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+
+  .red-ad-modal__gallery img,
+  .red-ad-premium__gallery img,
+  .red-ad-spotlight__gallery img {
+    height: 96px;
+  }
+}

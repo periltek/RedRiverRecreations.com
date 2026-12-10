@@ -1,6 +1,7 @@
 /* The Red Radio - the retro tuner on the public pages.
    Paired with assets/css/red-radio.css. Configured by platform.json's radio block:
-   one stable file name, one cacheToken, no autoplay and one audio element per page. */
+   a lineup of stable files (streams), one cacheToken, no autoplay and one audio
+   element per page. A block with only streamUrl still plays as a one-track lineup. */
 (function () {
   'use strict';
 
@@ -12,6 +13,30 @@
 
   var streamUrl = String(config.streamUrl || '').trim();
   var cacheToken = String(config.cacheToken || '').trim();
+
+  // A lineup plays in order. A block with only streamUrl still works: it becomes a
+  // one-track lineup, so every path below has the same shape.
+  var lineup = [];
+  (function () {
+    var list = Array.isArray(config.streams) ? config.streams : [];
+    for (var i = 0; i < list.length; i++) {
+      var entry = list[i];
+      var url = typeof entry === 'string' ? entry : String((entry && entry.url) || '');
+      url = url.trim();
+      if (!url) { continue; }
+      lineup.push({
+        url: url,
+        title: String((entry && entry.title) || '').trim(),
+        token: String((entry && (entry.cacheToken || entry.token)) || cacheToken).trim()
+      });
+    }
+
+    if (!lineup.length && streamUrl) {
+      lineup.push({ url: streamUrl, title: '', token: cacheToken });
+    }
+  })();
+
+  var trackIndex = 0;
   var stationTitle = String(config.title || 'The Red Radio').trim();
   var stationSubtitle = String(config.subtitle || 'Red River Gorge').trim();
   var artwork = String(config.artwork || '').trim();
@@ -54,11 +79,20 @@
     return prefix + value.replace(/^\.\//, '');
   }
 
-  function stationSrc() {
-    if (!streamUrl) { return ''; }
-    if (!cacheToken) { return streamUrl; }
-    var joiner = streamUrl.indexOf('?') >= 0 ? '&' : '?';
-    return streamUrl + joiner + 'v=' + encodeURIComponent(cacheToken);
+  function trackSrc(track) {
+    if (!track || !track.url) { return ''; }
+    if (!track.token) { return track.url; }
+    var joiner = track.url.indexOf('?') >= 0 ? '&' : '?';
+    return track.url + joiner + 'v=' + encodeURIComponent(track.token);
+  }
+
+  function currentTrack() {
+    return lineup[trackIndex] || null;
+  }
+
+  function trackTitle() {
+    var track = currentTrack();
+    return track && track.title ? track.title : stationTitle;
   }
 
   function formatTime(seconds) {
@@ -221,9 +255,20 @@
 
   function updatePlate() {
     if (!ui) { return; }
-    ui.plateTitle.textContent = notice ? notice.title : stationTitle;
-    ui.platePlace.textContent = notice ? 'Notice' : stationSubtitle;
-    ui.panel.setAttribute('data-mode', notice ? 'notice' : 'station');
+
+    if (notice) {
+      ui.plateTitle.textContent = notice.title;
+      ui.platePlace.textContent = 'Notice';
+      ui.panel.setAttribute('data-mode', 'notice');
+      return;
+    }
+
+    ui.plateTitle.textContent = trackTitle();
+    ui.platePlace.textContent = lineup.length > 1
+      ? (trackIndex + 1) + ' of ' + lineup.length + ' \u00B7 ' + stationSubtitle
+      : stationSubtitle;
+    ui.panel.setAttribute('data-mode', 'station');
+    ui.panel.setAttribute('data-track', String(trackIndex + 1));
   }
 
   function syncKnobs() {
@@ -259,6 +304,12 @@
     audio.addEventListener('loadedmetadata', onTime);
     audio.addEventListener('timeupdate', onTime);
     audio.addEventListener('ended', function () {
+      // The lineup rolls on by itself; a single file reports the end of the broadcast.
+      if (lineup.length > 1) {
+        stepTrack(1, true);
+        return;
+      }
+
       setStatus('That is the whole broadcast.');
       syncKnobs();
     });
@@ -299,7 +350,7 @@
       window.RedBridge.request('radio', {
         action: 'play',
         src: src,
-        title: notice ? notice.title : stationTitle
+        title: notice ? notice.title : trackTitle()
       });
       syncKnobs();
       return;
@@ -357,8 +408,8 @@
       ui.elapsed.textContent = '0:00';
     }
 
-    setSignal(streamUrl ? 'idle' : 'unset');
-    setStatus(streamUrl ? 'Press play to tune in.' : 'Signal not set up yet.');
+    setSignal(lineup.length ? 'idle' : 'unset');
+    setStatus(lineup.length ? 'Press play to tune in.' : 'Signal not set up yet.');
     syncKnobs();
   }
 
@@ -368,7 +419,7 @@
       return;
     }
 
-    playSource(stationSrc());
+    playSource(trackSrc(currentTrack()));
   }
 
   function togglePlay() {
@@ -420,6 +471,28 @@
     onTime();
   }
 
+  /**
+   * Moves through the lineup. With one track it returns false, so the buttons keep
+   * their ten-second seek. When the set is playing the next track starts; when it is
+   * paused the plate changes and play begins on the next tap.
+   */
+  function stepTrack(direction, autoplay) {
+    if (lineup.length < 2) { return false; }
+
+    trackIndex = (trackIndex + direction + lineup.length) % lineup.length;
+    notice = null;
+    updatePlate();
+
+    if (autoplay || isPlaying()) {
+      playSource(trackSrc(currentTrack()));
+    } else {
+      resetPlayback();
+    }
+
+    syncKnobs();
+    return true;
+  }
+
   // ---- Build -----------------------------------------------------------------
 
   function knob(action, glyph, label) {
@@ -434,7 +507,7 @@
     var widget = el('div', 'red-radio');
     widget.setAttribute('data-state', 'closed');
     widget.setAttribute('data-playing', 'false');
-    widget.setAttribute('data-signal', streamUrl ? 'idle' : 'unset');
+    widget.setAttribute('data-signal', lineup.length ? 'idle' : 'unset');
 
     var bubble = el('p', 'red-radio__bubble');
     bubble.hidden = true;
@@ -446,7 +519,7 @@
     panel.setAttribute('aria-label', 'The Red Radio');
 
     var plate = el('header', 'red-radio__plate');
-    var plateTitle = el('strong', 'red-radio__plate-title', stationTitle);
+    var plateTitle = el('strong', 'red-radio__plate-title', trackTitle());
     var platePlace = el('span', 'red-radio__plate-place', stationSubtitle);
     plate.appendChild(plateTitle);
     plate.appendChild(platePlace);
@@ -471,17 +544,18 @@
     dial.appendChild(tuner);
     dial.appendChild(elapsed);
 
+    var multiple = lineup.length > 1;
     var knobs = el('div', 'red-radio__knobs');
-    var rewind = knob('rewind', '\u23EE', 'Rewind ten seconds');
+    var rewind = knob('rewind', '\u23EE', multiple ? 'Previous track' : 'Rewind ten seconds');
     var toggle = knob('toggle', '\u25B8', 'Play the radio');
     var stop = knob('stop', '\u25A2', 'Stop');
-    var forward = knob('forward', '\u23ED', 'Forward ten seconds');
+    var forward = knob('forward', '\u23ED', multiple ? 'Next track' : 'Forward ten seconds');
     knobs.appendChild(rewind);
     knobs.appendChild(toggle);
     knobs.appendChild(stop);
     knobs.appendChild(forward);
 
-    var status = el('p', 'red-radio__status', streamUrl ? 'Press play to tune in.' : 'Signal not set up yet.');
+    var status = el('p', 'red-radio__status', lineup.length ? 'Press play to tune in.' : 'Signal not set up yet.');
     status.setAttribute('role', 'status');
 
     face.appendChild(grille);
@@ -518,6 +592,8 @@
       status: status
     };
 
+    updatePlate();
+
     toggleButton.addEventListener('click', function (event) {
       // The click that ends a drag must not also open or close the panel.
       if (suppressClick) {
@@ -538,12 +614,19 @@
 
     toggle.addEventListener('click', togglePlay);
     stop.addEventListener('click', stopPlayback);
-    rewind.addEventListener('click', function () { seekBy(-10); });
-    forward.addEventListener('click', function () { seekBy(10); });
+    rewind.addEventListener('click', function () {
+      if (!stepTrack(-1, false)) { seekBy(-10); }
+    });
+    forward.addEventListener('click', function () {
+      if (!stepTrack(1, false)) { seekBy(10); }
+    });
 
     if (bridged()) {
-      rewind.disabled = true;
-      forward.disabled = true;
+      // The native tuner owns the timeline, but a lineup can still skip tracks.
+      if (!multiple) {
+        rewind.disabled = true;
+        forward.disabled = true;
+      }
       tuner.disabled = true;
     }
 
@@ -599,7 +682,12 @@
     stop: stopPlayback,
     open: openPanel,
     close: closePanel,
-    isPlaying: isPlaying
+    isPlaying: isPlaying,
+    next: function () { stepTrack(1, false); },
+    previous: function () { stepTrack(-1, false); },
+    lineup: function () {
+      return lineup.map(function (track) { return track.title || track.url; });
+    }
   };
 
   if (document.readyState === 'loading') {
