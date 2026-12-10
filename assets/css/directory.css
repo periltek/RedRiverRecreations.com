@@ -417,7 +417,15 @@ body.detail { background: var(--bg); }
   background:
     radial-gradient(240px 180px at 20% 0%, var(--accent-soft), transparent 70%),
     linear-gradient(135deg, var(--panel-3), var(--panel));
+  display: grid;
+  align-content: center;
+  gap: 0.6rem;
+  padding: clamp(1.2rem, 3vw, 2rem);
 }
+.detail__photo__note { display: grid; gap: 0.55rem; }
+.detail__photo__note strong { font-size: 1.1rem; color: var(--ink); }
+.detail__photo__note p { margin: 0; font-size: 0.9rem; color: var(--body); max-width: 46ch; }
+.detail__photo__note .btn { justify-self: start; margin-top: 0.2rem; }
 .detail__kind { margin-bottom: 0.8rem; }
 .detail__hero h1 { margin-bottom: 0.8rem; font-size: clamp(2.2rem, 4.6vw, 3.6rem); }
 .detail__summary { font-size: 1.08rem; color: var(--ink-soft); margin-bottom: 1.1rem; max-width: 32ch; }

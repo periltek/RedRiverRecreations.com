@@ -91,6 +91,17 @@
     figure.appendChild(image);
   } else {
     figure.className = 'detail__photo detail__photo--empty';
+
+    // No art ships with the site either, so the space explains where a photo goes.
+    var note = element('div', 'detail__photo__note');
+    note.appendChild(element('strong', '', 'No photograph yet'));
+    note.appendChild(element('p', '',
+      'Send one and it may join this listing\u2019s album, a later edition, or our yearly reel. Sending does not promise a place in the app.'));
+    var send = element('a', 'btn btn--line', 'Send a photo');
+    send.href = 'mailto:AppSupport@RedRiverRecreations.com?subject=' +
+      encodeURIComponent('Photo for The Red: ' + (listing.name || ''));
+    note.appendChild(send);
+    figure.appendChild(note);
   }
   hero.appendChild(figure);
 

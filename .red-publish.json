@@ -1,5 +1,5 @@
 {
-    "generatedUtc": "2026-12-10T15:20:55.9841809Z",
+    "generatedUtc": "2026-12-10T19:52:15.4998843Z",
     "files": [
         "listing.html",
         "listings.html",
@@ -24,6 +24,7 @@
         "assets/css/directory.css",
         "assets/css/policy.css",
         "assets/css/red-radio.css",
+        "assets/css/site-help.css",
         "assets/css/site.css",
         "assets/img/brand-2.svg",
         "assets/img/brand.svg",
@@ -38,6 +39,7 @@
         "assets/js/publication.js",
         "assets/js/red-bridge.js",
         "assets/js/red-radio.js",
+        "assets/js/site-help.js",
         "assets/js/site.js",
         "listings/auxier-ridge/index.html",
         "listings/bedrock-rrg/index.html",
