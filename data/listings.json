@@ -1,11 +1,11 @@
 {
     "schemaVersion": 1,
-    "generatedUtc": "2026-12-10T15:02:07.3922898Z",
+    "generatedUtc": "2026-12-10T15:13:39.1348982Z",
     "source": "ContentRoot/listings",
     "listings": [
         {
             "id": "auxier-ridge",
-            "name": "Auxier Ridge",
+            "name": "Auxier Ridge Trail",
             "category": "Parks & trails",
             "tags": [
                 "ridge",
@@ -34,7 +34,7 @@
             "media": [],
             "packageId": "",
             "packageLabel": "",
-            "updatedUtc": "2026-12-09T14:55:50.7004702Z"
+            "updatedUtc": "2026-12-10T15:13:38.6503527Z"
         },
         {
             "id": "bedrock-rrg",

@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "updatedUtc": "2026-12-10T15:02:12.2144896Z",
+    "updatedUtc": "2026-12-10T15:13:46.4819195Z",
     "site": {
         "title": "The Red - Regional Platform",
         "eyebrow": "serving the Red River Gorge & Natural Bridge",
@@ -172,7 +172,7 @@
     "radio": {
         "enabled": true,
         "streamUrl": "https://github.com/periltek/RedRiverRecreations.com/raw/refs/heads/main/RedRadioStream.ogg",
-        "cacheToken": "20261210150212",
+        "cacheToken": "20261210151346",
         "title": "The Red Radio",
         "subtitle": "Red River Gorge",
         "artwork": "assets/img/radio/plate.svg",
