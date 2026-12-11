@@ -1,10 +1,10 @@
 {
   "id": "newsletter.the.red",
-  "version": 2,
+  "version": 4,
   "type": "html-publication",
   "title": "The Red",
   "entryPoint": "index.html",
   "summary": "A field guide to the Red River Gorge, built to be read before the signal drops.",
   "layout": "feature",
-  "updatedUtc": "2026-12-07T16:15:48.5342257Z"
+  "updatedUtc": "2026-12-11T15:01:03.7101355Z"
 }

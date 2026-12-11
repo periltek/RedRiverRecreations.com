@@ -1,5 +1,5 @@
 {
-    "generatedUtc": "2026-12-10T20:25:35.6543113Z",
+    "generatedUtc": "2026-12-11T15:01:26.2928831Z",
     "files": [
         "listing.html",
         "listings.html",
@@ -80,15 +80,9 @@
         "listings/zilpo-campground/index.html",
         "publications/events.december-calendar/content.json",
         "publications/events.december-calendar/index.html",
-        "publications/guide.hiking-basics/content.json",
-        "publications/guide.hiking-basics/index.html",
-        "publications/newsletter.december.at.the.gorge/content.json",
-        "publications/newsletter.december.at.the.gorge/draft.json",
-        "publications/newsletter.december.at.the.gorge/index.html",
         "publications/newsletter.the.red/content.json",
+        "publications/newsletter.the.red/draft.json",
         "publications/newsletter.the.red/index.html",
-        "publications/promo.packages/content.json",
-        "publications/promo.packages/index.html",
         "assets/img/promos/red-cent.svg",
         "assets/img/radio/plate.svg",
         "listings/auxier-ridge/photos/digi-doc-coming-soon.png",
@@ -96,19 +90,9 @@
         "publications/events.december-calendar/images/hero.svg",
         "publications/events.december-calendar/scripts/red-bridge.js",
         "publications/events.december-calendar/styles/publication.css",
-        "publications/guide.hiking-basics/images/hero.svg",
-        "publications/guide.hiking-basics/scripts/red-bridge.js",
-        "publications/guide.hiking-basics/styles/publication.css",
-        "publications/newsletter.december.at.the.gorge/images/hero.png",
-        "publications/newsletter.december.at.the.gorge/images/hero.svg",
-        "publications/newsletter.december.at.the.gorge/scripts/red-bridge.js",
-        "publications/newsletter.december.at.the.gorge/styles/publication.css",
         "publications/newsletter.the.red/images/hero.png",
         "publications/newsletter.the.red/scripts/red-bridge.js",
         "publications/newsletter.the.red/styles/publication.css",
-        "publications/promo.packages/images/hero.svg",
-        "publications/promo.packages/scripts/red-bridge.js",
-        "publications/promo.packages/styles/publication.css",
         "index.html"
     ]
 }

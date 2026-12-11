@@ -1,51 +1,23 @@
 {
     "schemaVersion": 1,
-    "generatedUtc": "2026-12-10T20:25:33.5428128Z",
-    "manifestVersion": "2026.12.09.065323",
+    "generatedUtc": "2026-12-11T15:01:03.9306684Z",
+    "manifestVersion": "2026.12.11.150103",
     "appVersion": "1.0.0",
     "source": "ContentRoot/manifest.json",
     "packages": [
         {
-            "id": "newsletter.december.at.the.gorge",
-            "version": 16,
-            "type": "html-publication",
-            "title": "December at the Gorge",
-            "summary": "Short days, quiet trails, and the clearest light of the year on the sandstone.",
-            "layout": "feature",
-            "label": "Newsletter",
-            "entryPoint": "index.html",
-            "sizeBytes": 1819058,
-            "sha256": "7aa47695e212e73215d455800830c7129fb879bb2f786c756155e7b953a85b84",
-            "updatedUtc": "2026-12-08T20:33:19.9539472Z",
-            "webPath": "publications/newsletter.december.at.the.gorge/index.html"
-        },
-        {
             "id": "newsletter.the.red",
-            "version": 2,
+            "version": 4,
             "type": "html-publication",
             "title": "The Red",
             "summary": "A field guide to the Red River Gorge, built to be read before the signal drops.",
             "layout": "feature",
             "label": "Newsletter",
             "entryPoint": "index.html",
-            "sizeBytes": 1817480,
-            "sha256": "580d92156575a9463090d6a809205aaac2fc1c1ed79e4601328f192f5800d966",
-            "updatedUtc": "2026-12-07T16:15:48.5342257Z",
+            "sizeBytes": 1818115,
+            "sha256": "9eeee1c7e6a95487e5f32ed6746c8d0b1e6640568d6d19133813e94e080ae287",
+            "updatedUtc": "2026-12-11T15:01:03.7101355Z",
             "webPath": "publications/newsletter.the.red/index.html"
-        },
-        {
-            "id": "guide.hiking-basics",
-            "version": 2,
-            "type": "html-publication",
-            "title": "First Trail, Done Right",
-            "summary": "Five habits that make a short hike feel easy and leave the place better than you found it.",
-            "layout": "guide",
-            "label": "Guide",
-            "entryPoint": "index.html",
-            "sizeBytes": 6174,
-            "sha256": "2c09c5077032a70d04d136f87aff6ca820dced6b193cd167a1deb42828c95a92",
-            "updatedUtc": "2026-12-05T14:59:32.3831563Z",
-            "webPath": "publications/guide.hiking-basics/index.html"
         },
         {
             "id": "events.december-calendar",
@@ -60,20 +32,6 @@
             "sha256": "990a224e6101ccb1b0e9e8f6e377110b1e31f43e32fdddc5350736219ab9a0fe",
             "updatedUtc": "2026-12-05T14:59:32.3916027Z",
             "webPath": "publications/events.december-calendar/index.html"
-        },
-        {
-            "id": "promo.packages",
-            "version": 2,
-            "type": "html-publication",
-            "title": "Promo Packages",
-            "summary": "The placements The Red sells directly, what each includes, and how rates are worked out.",
-            "layout": "promo",
-            "label": "Promos",
-            "entryPoint": "index.html",
-            "sizeBytes": 6880,
-            "sha256": "13c682c8e4764f2ba030061465d141f94d96084058a020f8168b21090b92ff47",
-            "updatedUtc": "2026-12-08T19:20:00.0000000Z",
-            "webPath": "publications/promo.packages/index.html"
         }
     ]
 }

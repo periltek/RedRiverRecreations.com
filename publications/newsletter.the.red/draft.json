@@ -1,0 +1,20 @@
+{
+  "packageId": "newsletter.the.red",
+  "layout": "feature",
+  "title": "The Red",
+  "kicker": "Regional News & Updates",
+  "summary": "A field guide to the Red River Gorge, built to be read before the signal drops.",
+  "author": "The Red Developer",
+  "dateLabel": "December 7, 2026",
+  "accentHex": "#FF370C",
+  "footerNote": "The Red - Red River Gorge & Natural Bridge",
+  "includeAction": true,
+  "actionEyebrow": "Keep reading",
+  "actionTitle": "December at the Gorge",
+  "actionBody": "Short days, quiet trails, and the clearest light of the year on the sandstone.",
+  "actionLabel": "Open the December issue",
+  "actionCommand": "openPublication",
+  "actionTarget": "newsletter.december.at.the.gorge",
+  "actionHref": "",
+  "body": "## Introducing The Red\n\nArticles and updates from The Red, in one place.\n\n> Introducing the Red Platform.\n"
+}
