@@ -427,6 +427,43 @@ p { margin: 0 0 1rem; }
 .place-list strong { font-family: var(--serif); font-size: 1.02rem; color: var(--ink); font-weight: 500; }
 .place-list span { color: var(--muted); }
 
+/* Expandable breakdown groups */
+.place-group { border-top: 1px solid var(--line); }
+.place-group > summary {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding: 0.85rem 0;
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.68rem;
+  font-family: var(--sans);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-hi);
+}
+.place-group > summary::-webkit-details-marker { display: none; }
+.place-group > summary::after {
+  content: "+";
+  margin-left: 0.1rem;
+  font-size: 1rem;
+  line-height: 1;
+  color: var(--muted);
+}
+.place-group[open] > summary::after { content: "\2013"; }
+.place-group > summary:hover .place-group__title { color: var(--accent); }
+.place-group__title { flex: 1; }
+.place-group__count {
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  text-transform: none;
+}
+.place-group .place-list { border-top: 0; margin-bottom: 1.25rem; }
+.place-group .place-list:empty { display: none; }
+
 .field-note {
   padding: 1rem 1.1rem;
   background: var(--accent-soft);

@@ -132,6 +132,15 @@
     renderRegionList(document.getElementById('region-districts'), region.districts, true);
     renderRegionList(document.getElementById('region-communities'), region.communities, false);
 
+    var setRegionCount = function (target, rows) {
+      if (!target || !Array.isArray(rows)) { return; }
+      var count = rows.length;
+      target.textContent = count ? count + (count === 1 ? ' place' : ' places') : '';
+    };
+
+    setRegionCount(document.getElementById('region-districts-count'), region.districts);
+    setRegionCount(document.getElementById('region-communities-count'), region.communities);
+
     var regionKnow = $('#region-know');
     if (regionKnow && Array.isArray(region.knowBefore)) {
       regionKnow.innerHTML = '';
